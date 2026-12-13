@@ -41,23 +41,58 @@
   },
   {
     "id": "ignca-conservation",
-    "title": "IGNCA conservation scan 82052",
+    "title": "P. B. S. Sengar, Conservation of The Taj Mahal, Puratattva 26 (1995\u201396), published 1996",
     "url": "https://ignca.gov.in/Asi_data/82052.pdf",
     "status": "downloaded_and_relevant_page_inspected",
-    "use": "PDF page 95, printed page 82: dimensions and well foundations.",
+    "use": "PDF pages 94\u201395, printed pages 81\u201382: foundations, masonry materials and dimensions.",
     "limits": "176-page scan. Dimension conflicts are recorded in README; source PDF not redistributed.",
     "accessed": "2026-12-13",
-    "redistributed": false
+    "redistributed": false,
+    "bibliography": {
+      "author": "P. B. S. Sengar",
+      "article": "Conservation of The Taj Mahal",
+      "journal": "Puratattva",
+      "issue": "26 (1995\u201396)",
+      "publication_year": 1996,
+      "publisher": "Indian Archaeological Society",
+      "inspected_pdf_pages": [
+        4,
+        6,
+        7,
+        94,
+        95
+      ]
+    },
+    "local_reference_fingerprint": {
+      "sha256": "669d18490b8a996c43520f228a2110ec0fd674a045bc3dad0dab6f5575dd7684",
+      "bytes": 12643271
+    }
   },
   {
     "id": "ignca-section",
-    "title": "IGNCA architecture scan 79132",
+    "title": "Ebba Koch, Mughal Architecture (IGNCA scan 79132)",
     "url": "https://ignca.gov.in/Asi_data/79132.pdf",
     "status": "downloaded_and_relevant_page_inspected",
     "use": "PDF page 98, printed page 99, Fig. 109: published Taj Mahal section.",
     "limits": "160-page scan. Visual proportion reference, not a traced or calibrated CAD drawing; PDF not redistributed.",
     "accessed": "2026-12-13",
-    "redistributed": false
+    "redistributed": false,
+    "bibliography": {
+      "author": "Ebba Koch",
+      "title": "Mughal Architecture",
+      "edition_year": "Not established from inspected front matter",
+      "inspected_pdf_pages": [
+        2,
+        97,
+        98,
+        99
+      ],
+      "section": "Fig. 109, printed page 99"
+    },
+    "local_reference_fingerprint": {
+      "sha256": "ba0cab26e873c0966316205ea3cd197e3896d0500e79c2158bdecac1eacb923f",
+      "bytes": 10178178
+    }
   },
   {
     "id": "bl-album",

@@ -10,7 +10,8 @@ The repository format and open-production approach were inspired by [krishnerkar
 
 - UNESCO World Heritage Centre — broad dating and significance of the Taj Mahal.
 - Department of Tourism, Government of Uttar Pradesh — architecture, history and site descriptions.
-- Indira Gandhi National Centre for the Arts digital collection — conservation and architectural scans, including dimension text and a published section.
+- P. B. S. Sengar, “Conservation of The Taj Mahal,” *Puratattva* 26 (1995–96), published by the Indian Archaeological Society in 1996, pp. 81–82 inspected. Digitized copy hosted by IGNCA.
+- Ebba Koch, *Mughal Architecture*, printed p. 99, Fig. 109. Digitized copy hosted by IGNCA; edition year not established from the inspected front matter.
 - British Library — catalogue record for an 1812–1815 album of plans and elevations; further research lead.
 - Smithsonian Libraries catalogue — bibliographic record for *Taj Mahal: The Illumined Tomb*, edited by Wayne E. Begley and Z. A. Desai (1989); further research lead.
 

@@ -551,7 +551,7 @@ SHOTS=[
  ('04','Arches and masonry',39,51,(45,-75,25),(35,-66,31),(8,-28,27),(0,-26,30),40),
  ('05','The great dome',51,68,(82,-110,88),(65,-105,81),(0,0,45),(0,0,49),53),
  ('06','Four minarets',68,78,(115,-138,67),(98,-142,60),(0,0,34),(0,0,35),46),
- ('07','Stone and ornament',78,86,(16,-43,17),(12,-41,17.5),(9.9,-28.76,16),(9.9,-28.76,16.5),48),
+ ('07','Stone and ornament',78,86,(16,-43,17),(12,-41,17.5),(9.9,-28.76,13.3),(9.9,-28.76,13.3),48),
  ('08','Mosque and jawab',86,95,(205,-166,97),(178,-151,88),(35,0,29),(23,0,34),40),
  ('09','A garden of four quarters',95,104,(80,-305,160),(45,-270,145),(0,-145,5),(0,-110,12),34),
  ('10','The completed complex',104,113,(0,-258,29),(0,-230,24),(0,0,34),(0,0,34),47),
@@ -578,8 +578,14 @@ for area in bpy.context.screen.areas:
     if area.type=='VIEW_3D':
         area.spaces.active.region_3d.view_perspective='CAMERA'
         area.spaces.active.clip_end=5000
-S.render.filepath=str(ROOT/'renders'/'frame_')
+S.render.filepath='//../renders/frame_'
 (ROOT/'evidence'/'shots.json').write_text(json.dumps(shots,indent=2))
+rigs=[]
+for code,label,start,end,p0,p1,t0,t1,lens in SHOTS:
+    rigs.append({'shot':code,'title':label,'start_frame':round(start*FPS)+1,'end_frame':round(end*FPS),
+                 'position_start_m':p0,'position_end_m':p1,'look_at_start_m':t0,'look_at_end_m':t1,
+                 'lens_mm':lens,'interpolation':'Blender default Bezier interpolation between keyed endpoint transforms'})
+(ROOT/'evidence'/'camera-rigs.json').write_text(json.dumps(rigs,indent=2)+'\n')
 with (ROOT/'evidence'/'frame-index.csv').open('w') as f:
     f.write('frame,seconds,shot,camera\n')
     for shot in shots:

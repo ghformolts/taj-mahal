@@ -21,4 +21,7 @@ movie.addEventListener('timeupdate',()=>buttons.forEach((button,i)=>{
   button.classList.toggle('active',active);
   button.setAttribute('aria-pressed',String(active));
 }));
-movie.querySelector('source').addEventListener('error',()=>document.querySelector('#video-status').hidden=false);
+const showVideoError=()=>document.querySelector('#video-status').hidden=false;
+movie.querySelector('source').addEventListener('error',showVideoError);
+movie.addEventListener('error',showVideoError);
+if(movie.error || movie.networkState===HTMLMediaElement.NETWORK_NO_SOURCE) showVideoError();

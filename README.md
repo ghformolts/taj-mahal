@@ -50,6 +50,7 @@ For a single frame's camera record:
 
 ```sh
 python3 tools/frame.py 2600
+python3 tools/frame.py 01:36:09
 ```
 
 Open `blender/Taj_Mahal.blend` in Blender and scrub the 1–2880 timeline. On macOS, `Explore_in_Blender.command` opens it directly. Rendering the current camera uses the actual scene geometry, not a pre-rendered movie inside Blender.

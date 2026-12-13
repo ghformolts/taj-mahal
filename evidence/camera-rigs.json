@@ -1,0 +1,310 @@
+[
+  {
+    "shot": "01",
+    "title": "The riverbank",
+    "start_frame": 1,
+    "end_frame": 192,
+    "position_start_m": [
+      115,
+      -150,
+      95
+    ],
+    "position_end_m": [
+      95,
+      -130,
+      80
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      0
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      2
+    ],
+    "lens_mm": 45,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "02",
+    "title": "Foundations and terrace",
+    "start_frame": 193,
+    "end_frame": 480,
+    "position_start_m": [
+      100,
+      -125,
+      70
+    ],
+    "position_end_m": [
+      80,
+      -115,
+      58
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      3
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      8
+    ],
+    "lens_mm": 45,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "03",
+    "title": "The mausoleum rises",
+    "start_frame": 481,
+    "end_frame": 936,
+    "position_start_m": [
+      106,
+      -145,
+      62
+    ],
+    "position_end_m": [
+      84,
+      -137,
+      52
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      20
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      28
+    ],
+    "lens_mm": 46,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "04",
+    "title": "Arches and masonry",
+    "start_frame": 937,
+    "end_frame": 1224,
+    "position_start_m": [
+      45,
+      -75,
+      25
+    ],
+    "position_end_m": [
+      35,
+      -66,
+      31
+    ],
+    "look_at_start_m": [
+      8,
+      -28,
+      27
+    ],
+    "look_at_end_m": [
+      0,
+      -26,
+      30
+    ],
+    "lens_mm": 40,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "05",
+    "title": "The great dome",
+    "start_frame": 1225,
+    "end_frame": 1632,
+    "position_start_m": [
+      82,
+      -110,
+      88
+    ],
+    "position_end_m": [
+      65,
+      -105,
+      81
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      45
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      49
+    ],
+    "lens_mm": 53,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "06",
+    "title": "Four minarets",
+    "start_frame": 1633,
+    "end_frame": 1872,
+    "position_start_m": [
+      115,
+      -138,
+      67
+    ],
+    "position_end_m": [
+      98,
+      -142,
+      60
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      34
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      35
+    ],
+    "lens_mm": 46,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "07",
+    "title": "Stone and ornament",
+    "start_frame": 1873,
+    "end_frame": 2064,
+    "position_start_m": [
+      16,
+      -43,
+      17
+    ],
+    "position_end_m": [
+      12,
+      -41,
+      17.5
+    ],
+    "look_at_start_m": [
+      9.9,
+      -28.76,
+      13.3
+    ],
+    "look_at_end_m": [
+      9.9,
+      -28.76,
+      13.3
+    ],
+    "lens_mm": 48,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "08",
+    "title": "Mosque and jawab",
+    "start_frame": 2065,
+    "end_frame": 2280,
+    "position_start_m": [
+      205,
+      -166,
+      97
+    ],
+    "position_end_m": [
+      178,
+      -151,
+      88
+    ],
+    "look_at_start_m": [
+      35,
+      0,
+      29
+    ],
+    "look_at_end_m": [
+      23,
+      0,
+      34
+    ],
+    "lens_mm": 40,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "09",
+    "title": "A garden of four quarters",
+    "start_frame": 2281,
+    "end_frame": 2496,
+    "position_start_m": [
+      80,
+      -305,
+      160
+    ],
+    "position_end_m": [
+      45,
+      -270,
+      145
+    ],
+    "look_at_start_m": [
+      0,
+      -145,
+      5
+    ],
+    "look_at_end_m": [
+      0,
+      -110,
+      12
+    ],
+    "lens_mm": 34,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "10",
+    "title": "The completed complex",
+    "start_frame": 2497,
+    "end_frame": 2712,
+    "position_start_m": [
+      0,
+      -258,
+      29
+    ],
+    "position_end_m": [
+      0,
+      -230,
+      24
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      34
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      34
+    ],
+    "lens_mm": 47,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  },
+  {
+    "shot": "11",
+    "title": "Along the Yamuna",
+    "start_frame": 2713,
+    "end_frame": 2880,
+    "position_start_m": [
+      -150,
+      140,
+      87
+    ],
+    "position_end_m": [
+      -128,
+      115,
+      75
+    ],
+    "look_at_start_m": [
+      0,
+      0,
+      35
+    ],
+    "look_at_end_m": [
+      0,
+      0,
+      38
+    ],
+    "lens_mm": 40,
+    "interpolation": "Blender default Bezier interpolation between keyed endpoint transforms"
+  }
+]

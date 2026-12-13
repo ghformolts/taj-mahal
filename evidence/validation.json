@@ -2,6 +2,7 @@
   "status": "passed",
   "finite_geometry": true,
   "external_images_missing": 0,
+  "camera_endpoint_checks": 22,
   "construction_states": [
     {
       "frame": 1,
