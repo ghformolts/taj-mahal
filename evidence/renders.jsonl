@@ -1,0 +1,468 @@
+{"frame": 120, "camera": "01 / The riverbank", "seconds_to_render": 1.769, "path": "renders/stills/0120.png", "resolution": [896, 504], "samples": 12}
+{"frame": 430, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.547, "path": "renders/stills/0430.png", "resolution": [896, 504], "samples": 12}
+{"frame": 850, "camera": "03 / The mausoleum rises", "seconds_to_render": 0.63, "path": "renders/stills/0850.png", "resolution": [896, 504], "samples": 12}
+{"frame": 1100, "camera": "04 / Arches and masonry", "seconds_to_render": 0.603, "path": "renders/stills/1100.png", "resolution": [896, 504], "samples": 12}
+{"frame": 1500, "camera": "05 / The double dome", "seconds_to_render": 0.58, "path": "renders/stills/1500.png", "resolution": [896, 504], "samples": 12}
+{"frame": 1770, "camera": "06 / Four minarets", "seconds_to_render": 0.534, "path": "renders/stills/1770.png", "resolution": [896, 504], "samples": 12}
+{"frame": 1980, "camera": "07 / Stone and ornament", "seconds_to_render": 0.563, "path": "renders/stills/1980.png", "resolution": [896, 504], "samples": 12}
+{"frame": 2190, "camera": "08 / Mosque and jawab", "seconds_to_render": 0.634, "path": "renders/stills/2190.png", "resolution": [896, 504], "samples": 12}
+{"frame": 2400, "camera": "09 / A garden of four quarters", "seconds_to_render": 0.937, "path": "renders/stills/2400.png", "resolution": [896, 504], "samples": 12}
+{"frame": 2600, "camera": "10 / The completed complex", "seconds_to_render": 0.748, "path": "renders/stills/2600.png", "resolution": [896, 504], "samples": 12}
+{"frame": 2800, "camera": "11 / Along the Yamuna", "seconds_to_render": 0.679, "path": "renders/stills/2800.png", "resolution": [896, 504], "samples": 12}
+{"frame": 1, "camera": "01 / The riverbank", "seconds_to_render": 1.21, "path": "renders/frames/0001.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 2, "camera": "01 / The riverbank", "seconds_to_render": 0.628, "path": "renders/frames/0002.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 3, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0003.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 4, "camera": "01 / The riverbank", "seconds_to_render": 0.636, "path": "renders/frames/0004.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 5, "camera": "01 / The riverbank", "seconds_to_render": 0.686, "path": "renders/frames/0005.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 6, "camera": "01 / The riverbank", "seconds_to_render": 0.538, "path": "renders/frames/0006.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 7, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0007.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 8, "camera": "01 / The riverbank", "seconds_to_render": 0.535, "path": "renders/frames/0008.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 9, "camera": "01 / The riverbank", "seconds_to_render": 0.581, "path": "renders/frames/0009.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 10, "camera": "01 / The riverbank", "seconds_to_render": 0.56, "path": "renders/frames/0010.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 11, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0011.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 12, "camera": "01 / The riverbank", "seconds_to_render": 0.538, "path": "renders/frames/0012.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 13, "camera": "01 / The riverbank", "seconds_to_render": 0.556, "path": "renders/frames/0013.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 14, "camera": "01 / The riverbank", "seconds_to_render": 0.579, "path": "renders/frames/0014.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 15, "camera": "01 / The riverbank", "seconds_to_render": 0.556, "path": "renders/frames/0015.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 16, "camera": "01 / The riverbank", "seconds_to_render": 0.539, "path": "renders/frames/0016.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 17, "camera": "01 / The riverbank", "seconds_to_render": 0.537, "path": "renders/frames/0017.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 18, "camera": "01 / The riverbank", "seconds_to_render": 0.532, "path": "renders/frames/0018.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 19, "camera": "01 / The riverbank", "seconds_to_render": 0.564, "path": "renders/frames/0019.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 20, "camera": "01 / The riverbank", "seconds_to_render": 0.601, "path": "renders/frames/0020.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 21, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0021.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 22, "camera": "01 / The riverbank", "seconds_to_render": 0.558, "path": "renders/frames/0022.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 23, "camera": "01 / The riverbank", "seconds_to_render": 0.544, "path": "renders/frames/0023.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 24, "camera": "01 / The riverbank", "seconds_to_render": 0.563, "path": "renders/frames/0024.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 25, "camera": "01 / The riverbank", "seconds_to_render": 0.567, "path": "renders/frames/0025.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 26, "camera": "01 / The riverbank", "seconds_to_render": 0.537, "path": "renders/frames/0026.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 27, "camera": "01 / The riverbank", "seconds_to_render": 0.537, "path": "renders/frames/0027.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 28, "camera": "01 / The riverbank", "seconds_to_render": 0.536, "path": "renders/frames/0028.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 29, "camera": "01 / The riverbank", "seconds_to_render": 0.578, "path": "renders/frames/0029.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 30, "camera": "01 / The riverbank", "seconds_to_render": 0.585, "path": "renders/frames/0030.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 31, "camera": "01 / The riverbank", "seconds_to_render": 0.57, "path": "renders/frames/0031.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 32, "camera": "01 / The riverbank", "seconds_to_render": 0.544, "path": "renders/frames/0032.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 33, "camera": "01 / The riverbank", "seconds_to_render": 0.541, "path": "renders/frames/0033.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 34, "camera": "01 / The riverbank", "seconds_to_render": 0.594, "path": "renders/frames/0034.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 35, "camera": "01 / The riverbank", "seconds_to_render": 0.594, "path": "renders/frames/0035.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 36, "camera": "01 / The riverbank", "seconds_to_render": 0.559, "path": "renders/frames/0036.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 37, "camera": "01 / The riverbank", "seconds_to_render": 0.54, "path": "renders/frames/0037.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 38, "camera": "01 / The riverbank", "seconds_to_render": 0.568, "path": "renders/frames/0038.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 39, "camera": "01 / The riverbank", "seconds_to_render": 0.568, "path": "renders/frames/0039.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 40, "camera": "01 / The riverbank", "seconds_to_render": 0.555, "path": "renders/frames/0040.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 41, "camera": "01 / The riverbank", "seconds_to_render": 0.535, "path": "renders/frames/0041.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 42, "camera": "01 / The riverbank", "seconds_to_render": 0.558, "path": "renders/frames/0042.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 43, "camera": "01 / The riverbank", "seconds_to_render": 0.583, "path": "renders/frames/0043.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 44, "camera": "01 / The riverbank", "seconds_to_render": 0.571, "path": "renders/frames/0044.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 45, "camera": "01 / The riverbank", "seconds_to_render": 0.567, "path": "renders/frames/0045.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 46, "camera": "01 / The riverbank", "seconds_to_render": 0.549, "path": "renders/frames/0046.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 47, "camera": "01 / The riverbank", "seconds_to_render": 0.61, "path": "renders/frames/0047.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 48, "camera": "01 / The riverbank", "seconds_to_render": 0.55, "path": "renders/frames/0048.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 49, "camera": "01 / The riverbank", "seconds_to_render": 0.61, "path": "renders/frames/0049.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 50, "camera": "01 / The riverbank", "seconds_to_render": 0.555, "path": "renders/frames/0050.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 51, "camera": "01 / The riverbank", "seconds_to_render": 0.544, "path": "renders/frames/0051.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 52, "camera": "01 / The riverbank", "seconds_to_render": 0.549, "path": "renders/frames/0052.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 53, "camera": "01 / The riverbank", "seconds_to_render": 0.562, "path": "renders/frames/0053.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 54, "camera": "01 / The riverbank", "seconds_to_render": 0.547, "path": "renders/frames/0054.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 55, "camera": "01 / The riverbank", "seconds_to_render": 0.595, "path": "renders/frames/0055.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 56, "camera": "01 / The riverbank", "seconds_to_render": 0.599, "path": "renders/frames/0056.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 57, "camera": "01 / The riverbank", "seconds_to_render": 0.57, "path": "renders/frames/0057.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 58, "camera": "01 / The riverbank", "seconds_to_render": 0.562, "path": "renders/frames/0058.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 59, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0059.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 60, "camera": "01 / The riverbank", "seconds_to_render": 0.55, "path": "renders/frames/0060.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 61, "camera": "01 / The riverbank", "seconds_to_render": 0.626, "path": "renders/frames/0061.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 62, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0062.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 63, "camera": "01 / The riverbank", "seconds_to_render": 0.561, "path": "renders/frames/0063.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 64, "camera": "01 / The riverbank", "seconds_to_render": 0.552, "path": "renders/frames/0064.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 65, "camera": "01 / The riverbank", "seconds_to_render": 0.574, "path": "renders/frames/0065.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 66, "camera": "01 / The riverbank", "seconds_to_render": 0.558, "path": "renders/frames/0066.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 67, "camera": "01 / The riverbank", "seconds_to_render": 0.573, "path": "renders/frames/0067.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 68, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0068.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 69, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0069.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 70, "camera": "01 / The riverbank", "seconds_to_render": 0.558, "path": "renders/frames/0070.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 71, "camera": "01 / The riverbank", "seconds_to_render": 0.547, "path": "renders/frames/0071.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 72, "camera": "01 / The riverbank", "seconds_to_render": 0.542, "path": "renders/frames/0072.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 73, "camera": "01 / The riverbank", "seconds_to_render": 0.571, "path": "renders/frames/0073.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 74, "camera": "01 / The riverbank", "seconds_to_render": 0.544, "path": "renders/frames/0074.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 75, "camera": "01 / The riverbank", "seconds_to_render": 0.548, "path": "renders/frames/0075.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 76, "camera": "01 / The riverbank", "seconds_to_render": 0.586, "path": "renders/frames/0076.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 77, "camera": "01 / The riverbank", "seconds_to_render": 0.572, "path": "renders/frames/0077.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 78, "camera": "01 / The riverbank", "seconds_to_render": 0.556, "path": "renders/frames/0078.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 79, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0079.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 80, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0080.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 81, "camera": "01 / The riverbank", "seconds_to_render": 0.545, "path": "renders/frames/0081.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 82, "camera": "01 / The riverbank", "seconds_to_render": 0.561, "path": "renders/frames/0082.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 83, "camera": "01 / The riverbank", "seconds_to_render": 0.583, "path": "renders/frames/0083.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 84, "camera": "01 / The riverbank", "seconds_to_render": 0.561, "path": "renders/frames/0084.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 85, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0085.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 86, "camera": "01 / The riverbank", "seconds_to_render": 0.571, "path": "renders/frames/0086.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 87, "camera": "01 / The riverbank", "seconds_to_render": 0.575, "path": "renders/frames/0087.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 88, "camera": "01 / The riverbank", "seconds_to_render": 0.578, "path": "renders/frames/0088.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 89, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0089.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 90, "camera": "01 / The riverbank", "seconds_to_render": 0.595, "path": "renders/frames/0090.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 91, "camera": "01 / The riverbank", "seconds_to_render": 0.611, "path": "renders/frames/0091.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 92, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0092.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 93, "camera": "01 / The riverbank", "seconds_to_render": 0.571, "path": "renders/frames/0093.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 94, "camera": "01 / The riverbank", "seconds_to_render": 0.556, "path": "renders/frames/0094.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 95, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0095.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 96, "camera": "01 / The riverbank", "seconds_to_render": 0.575, "path": "renders/frames/0096.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 97, "camera": "01 / The riverbank", "seconds_to_render": 0.56, "path": "renders/frames/0097.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 98, "camera": "01 / The riverbank", "seconds_to_render": 0.545, "path": "renders/frames/0098.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 99, "camera": "01 / The riverbank", "seconds_to_render": 0.541, "path": "renders/frames/0099.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 100, "camera": "01 / The riverbank", "seconds_to_render": 0.56, "path": "renders/frames/0100.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 101, "camera": "01 / The riverbank", "seconds_to_render": 0.548, "path": "renders/frames/0101.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 102, "camera": "01 / The riverbank", "seconds_to_render": 0.583, "path": "renders/frames/0102.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 103, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0103.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 104, "camera": "01 / The riverbank", "seconds_to_render": 0.544, "path": "renders/frames/0104.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 105, "camera": "01 / The riverbank", "seconds_to_render": 0.545, "path": "renders/frames/0105.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 106, "camera": "01 / The riverbank", "seconds_to_render": 0.552, "path": "renders/frames/0106.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 107, "camera": "01 / The riverbank", "seconds_to_render": 0.558, "path": "renders/frames/0107.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 108, "camera": "01 / The riverbank", "seconds_to_render": 0.55, "path": "renders/frames/0108.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 109, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0109.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 110, "camera": "01 / The riverbank", "seconds_to_render": 0.549, "path": "renders/frames/0110.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 111, "camera": "01 / The riverbank", "seconds_to_render": 0.545, "path": "renders/frames/0111.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 112, "camera": "01 / The riverbank", "seconds_to_render": 0.647, "path": "renders/frames/0112.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 113, "camera": "01 / The riverbank", "seconds_to_render": 0.609, "path": "renders/frames/0113.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 114, "camera": "01 / The riverbank", "seconds_to_render": 0.588, "path": "renders/frames/0114.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 115, "camera": "01 / The riverbank", "seconds_to_render": 0.555, "path": "renders/frames/0115.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 116, "camera": "01 / The riverbank", "seconds_to_render": 0.549, "path": "renders/frames/0116.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 117, "camera": "01 / The riverbank", "seconds_to_render": 0.549, "path": "renders/frames/0117.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 118, "camera": "01 / The riverbank", "seconds_to_render": 0.561, "path": "renders/frames/0118.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 119, "camera": "01 / The riverbank", "seconds_to_render": 0.552, "path": "renders/frames/0119.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 120, "camera": "01 / The riverbank", "seconds_to_render": 0.614, "path": "renders/frames/0120.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 121, "camera": "01 / The riverbank", "seconds_to_render": 0.602, "path": "renders/frames/0121.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 122, "camera": "01 / The riverbank", "seconds_to_render": 0.576, "path": "renders/frames/0122.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 123, "camera": "01 / The riverbank", "seconds_to_render": 0.559, "path": "renders/frames/0123.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 124, "camera": "01 / The riverbank", "seconds_to_render": 0.605, "path": "renders/frames/0124.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 125, "camera": "01 / The riverbank", "seconds_to_render": 0.601, "path": "renders/frames/0125.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 126, "camera": "01 / The riverbank", "seconds_to_render": 0.556, "path": "renders/frames/0126.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 127, "camera": "01 / The riverbank", "seconds_to_render": 0.56, "path": "renders/frames/0127.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 128, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0128.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 129, "camera": "01 / The riverbank", "seconds_to_render": 0.614, "path": "renders/frames/0129.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 130, "camera": "01 / The riverbank", "seconds_to_render": 0.563, "path": "renders/frames/0130.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 131, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0131.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 132, "camera": "01 / The riverbank", "seconds_to_render": 0.58, "path": "renders/frames/0132.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 133, "camera": "01 / The riverbank", "seconds_to_render": 0.613, "path": "renders/frames/0133.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 134, "camera": "01 / The riverbank", "seconds_to_render": 0.56, "path": "renders/frames/0134.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 135, "camera": "01 / The riverbank", "seconds_to_render": 0.57, "path": "renders/frames/0135.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 136, "camera": "01 / The riverbank", "seconds_to_render": 0.548, "path": "renders/frames/0136.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 137, "camera": "01 / The riverbank", "seconds_to_render": 0.601, "path": "renders/frames/0137.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 138, "camera": "01 / The riverbank", "seconds_to_render": 0.578, "path": "renders/frames/0138.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 139, "camera": "01 / The riverbank", "seconds_to_render": 0.707, "path": "renders/frames/0139.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 140, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0140.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 141, "camera": "01 / The riverbank", "seconds_to_render": 0.633, "path": "renders/frames/0141.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 142, "camera": "01 / The riverbank", "seconds_to_render": 0.601, "path": "renders/frames/0142.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 143, "camera": "01 / The riverbank", "seconds_to_render": 0.572, "path": "renders/frames/0143.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 144, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0144.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 145, "camera": "01 / The riverbank", "seconds_to_render": 0.565, "path": "renders/frames/0145.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 146, "camera": "01 / The riverbank", "seconds_to_render": 0.618, "path": "renders/frames/0146.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 147, "camera": "01 / The riverbank", "seconds_to_render": 0.604, "path": "renders/frames/0147.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 148, "camera": "01 / The riverbank", "seconds_to_render": 0.58, "path": "renders/frames/0148.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 149, "camera": "01 / The riverbank", "seconds_to_render": 0.565, "path": "renders/frames/0149.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 150, "camera": "01 / The riverbank", "seconds_to_render": 0.616, "path": "renders/frames/0150.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 151, "camera": "01 / The riverbank", "seconds_to_render": 0.597, "path": "renders/frames/0151.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 152, "camera": "01 / The riverbank", "seconds_to_render": 0.558, "path": "renders/frames/0152.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 153, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0153.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 154, "camera": "01 / The riverbank", "seconds_to_render": 0.597, "path": "renders/frames/0154.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 155, "camera": "01 / The riverbank", "seconds_to_render": 0.608, "path": "renders/frames/0155.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 156, "camera": "01 / The riverbank", "seconds_to_render": 0.571, "path": "renders/frames/0156.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 157, "camera": "01 / The riverbank", "seconds_to_render": 0.554, "path": "renders/frames/0157.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 158, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0158.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 159, "camera": "01 / The riverbank", "seconds_to_render": 0.607, "path": "renders/frames/0159.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 160, "camera": "01 / The riverbank", "seconds_to_render": 0.582, "path": "renders/frames/0160.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 161, "camera": "01 / The riverbank", "seconds_to_render": 0.574, "path": "renders/frames/0161.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 162, "camera": "01 / The riverbank", "seconds_to_render": 0.565, "path": "renders/frames/0162.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 163, "camera": "01 / The riverbank", "seconds_to_render": 0.586, "path": "renders/frames/0163.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 164, "camera": "01 / The riverbank", "seconds_to_render": 0.581, "path": "renders/frames/0164.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 165, "camera": "01 / The riverbank", "seconds_to_render": 0.554, "path": "renders/frames/0165.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 166, "camera": "01 / The riverbank", "seconds_to_render": 0.551, "path": "renders/frames/0166.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 167, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0167.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 168, "camera": "01 / The riverbank", "seconds_to_render": 0.605, "path": "renders/frames/0168.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 169, "camera": "01 / The riverbank", "seconds_to_render": 0.596, "path": "renders/frames/0169.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 170, "camera": "01 / The riverbank", "seconds_to_render": 0.566, "path": "renders/frames/0170.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 171, "camera": "01 / The riverbank", "seconds_to_render": 0.571, "path": "renders/frames/0171.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 172, "camera": "01 / The riverbank", "seconds_to_render": 0.572, "path": "renders/frames/0172.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 173, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0173.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 174, "camera": "01 / The riverbank", "seconds_to_render": 0.559, "path": "renders/frames/0174.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 175, "camera": "01 / The riverbank", "seconds_to_render": 0.58, "path": "renders/frames/0175.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 176, "camera": "01 / The riverbank", "seconds_to_render": 0.583, "path": "renders/frames/0176.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 177, "camera": "01 / The riverbank", "seconds_to_render": 0.582, "path": "renders/frames/0177.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 178, "camera": "01 / The riverbank", "seconds_to_render": 0.564, "path": "renders/frames/0178.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 179, "camera": "01 / The riverbank", "seconds_to_render": 0.581, "path": "renders/frames/0179.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 180, "camera": "01 / The riverbank", "seconds_to_render": 0.581, "path": "renders/frames/0180.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 181, "camera": "01 / The riverbank", "seconds_to_render": 0.552, "path": "renders/frames/0181.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 182, "camera": "01 / The riverbank", "seconds_to_render": 0.557, "path": "renders/frames/0182.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 183, "camera": "01 / The riverbank", "seconds_to_render": 0.612, "path": "renders/frames/0183.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 184, "camera": "01 / The riverbank", "seconds_to_render": 0.581, "path": "renders/frames/0184.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 185, "camera": "01 / The riverbank", "seconds_to_render": 0.569, "path": "renders/frames/0185.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 186, "camera": "01 / The riverbank", "seconds_to_render": 0.559, "path": "renders/frames/0186.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 187, "camera": "01 / The riverbank", "seconds_to_render": 0.575, "path": "renders/frames/0187.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 188, "camera": "01 / The riverbank", "seconds_to_render": 0.581, "path": "renders/frames/0188.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 189, "camera": "01 / The riverbank", "seconds_to_render": 0.552, "path": "renders/frames/0189.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 190, "camera": "01 / The riverbank", "seconds_to_render": 0.55, "path": "renders/frames/0190.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 191, "camera": "01 / The riverbank", "seconds_to_render": 0.563, "path": "renders/frames/0191.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 192, "camera": "01 / The riverbank", "seconds_to_render": 0.591, "path": "renders/frames/0192.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 193, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.585, "path": "renders/frames/0193.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 194, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.566, "path": "renders/frames/0194.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 195, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.578, "path": "renders/frames/0195.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 196, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.576, "path": "renders/frames/0196.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 197, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.587, "path": "renders/frames/0197.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 198, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.557, "path": "renders/frames/0198.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 199, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.559, "path": "renders/frames/0199.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 200, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.558, "path": "renders/frames/0200.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 201, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.551, "path": "renders/frames/0201.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 202, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.56, "path": "renders/frames/0202.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 203, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.555, "path": "renders/frames/0203.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 204, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.562, "path": "renders/frames/0204.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 205, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.549, "path": "renders/frames/0205.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 206, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.551, "path": "renders/frames/0206.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 207, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.556, "path": "renders/frames/0207.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 208, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.551, "path": "renders/frames/0208.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 209, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.55, "path": "renders/frames/0209.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 210, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.556, "path": "renders/frames/0210.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 211, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.559, "path": "renders/frames/0211.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 212, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.555, "path": "renders/frames/0212.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 213, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.56, "path": "renders/frames/0213.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 214, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.549, "path": "renders/frames/0214.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 215, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.551, "path": "renders/frames/0215.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 216, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.556, "path": "renders/frames/0216.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 217, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.568, "path": "renders/frames/0217.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 218, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.567, "path": "renders/frames/0218.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 219, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.64, "path": "renders/frames/0219.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 220, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.645, "path": "renders/frames/0220.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 221, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.59, "path": "renders/frames/0221.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 222, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.565, "path": "renders/frames/0222.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 223, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.556, "path": "renders/frames/0223.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 224, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.556, "path": "renders/frames/0224.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 225, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.572, "path": "renders/frames/0225.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 226, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.564, "path": "renders/frames/0226.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 227, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.623, "path": "renders/frames/0227.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 228, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.601, "path": "renders/frames/0228.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 229, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.572, "path": "renders/frames/0229.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 230, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.566, "path": "renders/frames/0230.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 231, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.622, "path": "renders/frames/0231.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 232, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.591, "path": "renders/frames/0232.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 233, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.571, "path": "renders/frames/0233.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 234, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.571, "path": "renders/frames/0234.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 235, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.577, "path": "renders/frames/0235.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 236, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.62, "path": "renders/frames/0236.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 237, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.574, "path": "renders/frames/0237.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 238, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.573, "path": "renders/frames/0238.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 239, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.591, "path": "renders/frames/0239.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 240, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.6, "path": "renders/frames/0240.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 241, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0241.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 242, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.695, "path": "renders/frames/0242.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 243, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.583, "path": "renders/frames/0243.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 244, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.616, "path": "renders/frames/0244.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 245, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.64, "path": "renders/frames/0245.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 246, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.614, "path": "renders/frames/0246.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 247, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.575, "path": "renders/frames/0247.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 248, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.618, "path": "renders/frames/0248.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 249, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.693, "path": "renders/frames/0249.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 250, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.644, "path": "renders/frames/0250.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 251, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.654, "path": "renders/frames/0251.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 252, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.691, "path": "renders/frames/0252.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 253, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.824, "path": "renders/frames/0253.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 254, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.688, "path": "renders/frames/0254.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 255, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.678, "path": "renders/frames/0255.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 256, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.734, "path": "renders/frames/0256.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 257, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.709, "path": "renders/frames/0257.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 258, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.59, "path": "renders/frames/0258.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 259, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.749, "path": "renders/frames/0259.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 260, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.617, "path": "renders/frames/0260.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 261, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.758, "path": "renders/frames/0261.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 262, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.807, "path": "renders/frames/0262.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 263, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.59, "path": "renders/frames/0263.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 264, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.559, "path": "renders/frames/0264.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 265, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.565, "path": "renders/frames/0265.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 266, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.561, "path": "renders/frames/0266.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 267, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.562, "path": "renders/frames/0267.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 268, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.564, "path": "renders/frames/0268.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 269, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.564, "path": "renders/frames/0269.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 270, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.563, "path": "renders/frames/0270.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 271, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.563, "path": "renders/frames/0271.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 272, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.565, "path": "renders/frames/0272.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 273, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.572, "path": "renders/frames/0273.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 274, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.577, "path": "renders/frames/0274.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 275, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.555, "path": "renders/frames/0275.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 276, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.561, "path": "renders/frames/0276.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 277, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.577, "path": "renders/frames/0277.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 278, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.569, "path": "renders/frames/0278.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 279, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.564, "path": "renders/frames/0279.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 280, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.583, "path": "renders/frames/0280.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 281, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.56, "path": "renders/frames/0281.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 282, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.562, "path": "renders/frames/0282.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 283, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.567, "path": "renders/frames/0283.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 284, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.577, "path": "renders/frames/0284.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 285, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.564, "path": "renders/frames/0285.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 286, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.565, "path": "renders/frames/0286.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 287, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.577, "path": "renders/frames/0287.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 288, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.561, "path": "renders/frames/0288.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 289, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.573, "path": "renders/frames/0289.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 290, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.566, "path": "renders/frames/0290.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 291, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.571, "path": "renders/frames/0291.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 292, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.573, "path": "renders/frames/0292.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 293, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.568, "path": "renders/frames/0293.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 294, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.577, "path": "renders/frames/0294.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 295, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.566, "path": "renders/frames/0295.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 296, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.565, "path": "renders/frames/0296.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 297, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.58, "path": "renders/frames/0297.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 298, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.578, "path": "renders/frames/0298.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 299, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.563, "path": "renders/frames/0299.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 300, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.563, "path": "renders/frames/0300.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 301, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.561, "path": "renders/frames/0301.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 302, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.599, "path": "renders/frames/0302.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 303, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.665, "path": "renders/frames/0303.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 304, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.702, "path": "renders/frames/0304.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 305, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.612, "path": "renders/frames/0305.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 306, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.598, "path": "renders/frames/0306.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 307, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.581, "path": "renders/frames/0307.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 308, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.621, "path": "renders/frames/0308.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 309, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.572, "path": "renders/frames/0309.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 310, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.57, "path": "renders/frames/0310.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 311, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.562, "path": "renders/frames/0311.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 312, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.552, "path": "renders/frames/0312.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 313, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.55, "path": "renders/frames/0313.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 314, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.568, "path": "renders/frames/0314.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 315, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.583, "path": "renders/frames/0315.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 316, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0316.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 317, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.601, "path": "renders/frames/0317.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 318, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.587, "path": "renders/frames/0318.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 319, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0319.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 320, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.618, "path": "renders/frames/0320.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 321, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.612, "path": "renders/frames/0321.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 322, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.59, "path": "renders/frames/0322.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 323, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.696, "path": "renders/frames/0323.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 324, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.578, "path": "renders/frames/0324.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 325, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.587, "path": "renders/frames/0325.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 326, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0326.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 327, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.576, "path": "renders/frames/0327.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 328, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.599, "path": "renders/frames/0328.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 329, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.581, "path": "renders/frames/0329.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 330, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.655, "path": "renders/frames/0330.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 331, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.659, "path": "renders/frames/0331.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 332, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.66, "path": "renders/frames/0332.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 333, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.602, "path": "renders/frames/0333.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 334, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.6, "path": "renders/frames/0334.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 335, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.593, "path": "renders/frames/0335.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 336, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.595, "path": "renders/frames/0336.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 337, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.591, "path": "renders/frames/0337.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 338, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.589, "path": "renders/frames/0338.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 339, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.601, "path": "renders/frames/0339.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 340, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.599, "path": "renders/frames/0340.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 341, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.595, "path": "renders/frames/0341.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 342, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.586, "path": "renders/frames/0342.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 343, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.585, "path": "renders/frames/0343.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 344, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.589, "path": "renders/frames/0344.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 345, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.603, "path": "renders/frames/0345.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 346, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0346.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 347, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.603, "path": "renders/frames/0347.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 348, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.596, "path": "renders/frames/0348.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 349, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.705, "path": "renders/frames/0349.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 350, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.897, "path": "renders/frames/0350.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 351, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.592, "path": "renders/frames/0351.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 352, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.607, "path": "renders/frames/0352.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 353, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.598, "path": "renders/frames/0353.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 354, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.59, "path": "renders/frames/0354.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 355, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.593, "path": "renders/frames/0355.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 356, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.599, "path": "renders/frames/0356.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 357, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.683, "path": "renders/frames/0357.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 358, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.65, "path": "renders/frames/0358.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 359, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0359.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 360, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.627, "path": "renders/frames/0360.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 361, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.648, "path": "renders/frames/0361.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 362, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.602, "path": "renders/frames/0362.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 363, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.609, "path": "renders/frames/0363.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 364, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.609, "path": "renders/frames/0364.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 365, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.633, "path": "renders/frames/0365.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 366, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.622, "path": "renders/frames/0366.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 367, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.611, "path": "renders/frames/0367.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 368, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.615, "path": "renders/frames/0368.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 369, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.621, "path": "renders/frames/0369.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 370, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.603, "path": "renders/frames/0370.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 371, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.603, "path": "renders/frames/0371.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 372, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.649, "path": "renders/frames/0372.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 373, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.646, "path": "renders/frames/0373.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 374, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.602, "path": "renders/frames/0374.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 375, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.639, "path": "renders/frames/0375.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 376, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.639, "path": "renders/frames/0376.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 377, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.607, "path": "renders/frames/0377.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 378, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0378.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 379, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.623, "path": "renders/frames/0379.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 380, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.642, "path": "renders/frames/0380.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 381, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.615, "path": "renders/frames/0381.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 382, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.593, "path": "renders/frames/0382.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 383, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.608, "path": "renders/frames/0383.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 384, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.612, "path": "renders/frames/0384.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 385, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.601, "path": "renders/frames/0385.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 386, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.604, "path": "renders/frames/0386.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 387, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.625, "path": "renders/frames/0387.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 388, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.643, "path": "renders/frames/0388.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 389, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.61, "path": "renders/frames/0389.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 390, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.599, "path": "renders/frames/0390.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 391, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.598, "path": "renders/frames/0391.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 392, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.645, "path": "renders/frames/0392.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 393, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.623, "path": "renders/frames/0393.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 394, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.608, "path": "renders/frames/0394.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 395, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.609, "path": "renders/frames/0395.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 396, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.62, "path": "renders/frames/0396.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 397, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.599, "path": "renders/frames/0397.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 398, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.604, "path": "renders/frames/0398.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 399, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.622, "path": "renders/frames/0399.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 400, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.613, "path": "renders/frames/0400.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 401, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.621, "path": "renders/frames/0401.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 402, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.612, "path": "renders/frames/0402.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 403, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.62, "path": "renders/frames/0403.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 404, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.603, "path": "renders/frames/0404.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 405, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.615, "path": "renders/frames/0405.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 406, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.627, "path": "renders/frames/0406.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 407, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.617, "path": "renders/frames/0407.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 408, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.614, "path": "renders/frames/0408.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 409, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.688, "path": "renders/frames/0409.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 410, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.647, "path": "renders/frames/0410.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 411, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.607, "path": "renders/frames/0411.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 412, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.634, "path": "renders/frames/0412.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 413, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.646, "path": "renders/frames/0413.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 414, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.632, "path": "renders/frames/0414.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 415, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.605, "path": "renders/frames/0415.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 416, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.627, "path": "renders/frames/0416.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 417, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.652, "path": "renders/frames/0417.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 418, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.623, "path": "renders/frames/0418.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 419, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.596, "path": "renders/frames/0419.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 420, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.636, "path": "renders/frames/0420.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 421, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.664, "path": "renders/frames/0421.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 422, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.647, "path": "renders/frames/0422.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 423, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.617, "path": "renders/frames/0423.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 424, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.62, "path": "renders/frames/0424.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 425, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.628, "path": "renders/frames/0425.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 426, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.632, "path": "renders/frames/0426.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 427, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.606, "path": "renders/frames/0427.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 428, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.601, "path": "renders/frames/0428.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 429, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.649, "path": "renders/frames/0429.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 430, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.66, "path": "renders/frames/0430.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 431, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.672, "path": "renders/frames/0431.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 432, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.629, "path": "renders/frames/0432.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 433, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.602, "path": "renders/frames/0433.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 434, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.64, "path": "renders/frames/0434.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 435, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.632, "path": "renders/frames/0435.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 436, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.633, "path": "renders/frames/0436.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 437, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.617, "path": "renders/frames/0437.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 438, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.614, "path": "renders/frames/0438.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 439, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.654, "path": "renders/frames/0439.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 440, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.654, "path": "renders/frames/0440.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 441, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.619, "path": "renders/frames/0441.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 442, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.637, "path": "renders/frames/0442.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 443, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.651, "path": "renders/frames/0443.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 444, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.628, "path": "renders/frames/0444.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 445, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.62, "path": "renders/frames/0445.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 446, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.619, "path": "renders/frames/0446.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 447, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.637, "path": "renders/frames/0447.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 448, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.634, "path": "renders/frames/0448.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 449, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.602, "path": "renders/frames/0449.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 450, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.622, "path": "renders/frames/0450.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 451, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.628, "path": "renders/frames/0451.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 452, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.631, "path": "renders/frames/0452.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 453, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.609, "path": "renders/frames/0453.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 454, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.616, "path": "renders/frames/0454.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 455, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.63, "path": "renders/frames/0455.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 456, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.636, "path": "renders/frames/0456.png", "resolution": [1280, 720], "samples": 12}
+{"frame": 457, "camera": "02 / Foundations and terrace", "seconds_to_render": 0.607, "path": "renders/frames/0457.png", "resolution": [1280, 720], "samples": 12}

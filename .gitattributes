@@ -1,0 +1,7 @@
+*.blend binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.wav binary
+*.py text eol=lf
+*.md text eol=lf

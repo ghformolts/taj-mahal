@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01",
+    "title": "The riverbank",
+    "start_frame": 1,
+    "end_frame": 192,
+    "start_seconds": 0,
+    "end_seconds": 8,
+    "camera": "01 / The riverbank",
+    "lens_mm": 45
+  },
+  {
+    "id": "02",
+    "title": "Foundations and terrace",
+    "start_frame": 193,
+    "end_frame": 480,
+    "start_seconds": 8,
+    "end_seconds": 20,
+    "camera": "02 / Foundations and terrace",
+    "lens_mm": 45
+  },
+  {
+    "id": "03",
+    "title": "The mausoleum rises",
+    "start_frame": 481,
+    "end_frame": 936,
+    "start_seconds": 20,
+    "end_seconds": 39,
+    "camera": "03 / The mausoleum rises",
+    "lens_mm": 46
+  },
+  {
+    "id": "04",
+    "title": "Arches and masonry",
+    "start_frame": 937,
+    "end_frame": 1224,
+    "start_seconds": 39,
+    "end_seconds": 51,
+    "camera": "04 / Arches and masonry",
+    "lens_mm": 40
+  },
+  {
+    "id": "05",
+    "title": "The great dome",
+    "start_frame": 1225,
+    "end_frame": 1632,
+    "start_seconds": 51,
+    "end_seconds": 68,
+    "camera": "05 / The great dome",
+    "lens_mm": 53
+  },
+  {
+    "id": "06",
+    "title": "Four minarets",
+    "start_frame": 1633,
+    "end_frame": 1872,
+    "start_seconds": 68,
+    "end_seconds": 78,
+    "camera": "06 / Four minarets",
+    "lens_mm": 46
+  },
+  {
+    "id": "07",
+    "title": "Stone and ornament",
+    "start_frame": 1873,
+    "end_frame": 2064,
+    "start_seconds": 78,
+    "end_seconds": 86,
+    "camera": "07 / Stone and ornament",
+    "lens_mm": 48
+  },
+  {
+    "id": "08",
+    "title": "Mosque and jawab",
+    "start_frame": 2065,
+    "end_frame": 2280,
+    "start_seconds": 86,
+    "end_seconds": 95,
+    "camera": "08 / Mosque and jawab",
+    "lens_mm": 40
+  },
+  {
+    "id": "09",
+    "title": "A garden of four quarters",
+    "start_frame": 2281,
+    "end_frame": 2496,
+    "start_seconds": 95,
+    "end_seconds": 104,
+    "camera": "09 / A garden of four quarters",
+    "lens_mm": 34
+  },
+  {
+    "id": "10",
+    "title": "The completed complex",
+    "start_frame": 2497,
+    "end_frame": 2712,
+    "start_seconds": 104,
+    "end_seconds": 113,
+    "camera": "10 / The completed complex",
+    "lens_mm": 47
+  },
+  {
+    "id": "11",
+    "title": "Along the Yamuna",
+    "start_frame": 2713,
+    "end_frame": 2880,
+    "start_seconds": 113,
+    "end_seconds": 120,
+    "camera": "11 / Along the Yamuna",
+    "lens_mm": 40
+  }
+]

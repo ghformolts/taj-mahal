@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "finite_geometry": true,
+  "external_images_missing": 0,
+  "construction_states": [
+    {
+      "frame": 1,
+      "camera": "01 / The riverbank",
+      "visible_meshes": 67
+    },
+    {
+      "frame": 241,
+      "camera": "02 / Foundations and terrace",
+      "visible_meshes": 94
+    },
+    {
+      "frame": 721,
+      "camera": "03 / The mausoleum rises",
+      "visible_meshes": 587
+    },
+    {
+      "frame": 1441,
+      "camera": "05 / The great dome",
+      "visible_meshes": 1605
+    },
+    {
+      "frame": 1921,
+      "camera": "07 / Stone and ornament",
+      "visible_meshes": 1772
+    },
+    {
+      "frame": 2401,
+      "camera": "09 / A garden of four quarters",
+      "visible_meshes": 2937
+    },
+    {
+      "frame": 2600,
+      "camera": "10 / The completed complex",
+      "visible_meshes": 3071
+    },
+    {
+      "frame": 2880,
+      "camera": "11 / Along the Yamuna",
+      "visible_meshes": 3071
+    }
+  ]
+}

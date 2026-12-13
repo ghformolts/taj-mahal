@@ -1,0 +1,10 @@
+research/raw/
+research/plates/
+renders/
+output/
+*.blend1
+*.blend2
+__pycache__/
+.DS_Store
+*.log
+.venv/

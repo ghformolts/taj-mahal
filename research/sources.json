@@ -1,0 +1,122 @@
+[
+  {
+    "id": "unesco",
+    "title": "UNESCO World Heritage Centre: Taj Mahal",
+    "url": "https://whc.unesco.org/en/list/252/",
+    "status": "consulted",
+    "use": "Broad chronology: mausoleum 1632\u20131648; subsidiary works completed 1653.",
+    "limits": "Chronology, not individual construction stages.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "up-history",
+    "title": "UP Tourism: Creation history",
+    "url": "https://www.tajmahal.gov.in/creation-history-of-taj-mahal.aspx",
+    "status": "consulted",
+    "use": "Historical overview.",
+    "limits": "Dating conventions can differ for commission and start of work.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "up-architecture",
+    "title": "UP Tourism: Architecture",
+    "url": "https://www.tajmahal.gov.in/architecture.aspx",
+    "status": "consulted",
+    "use": "Axial planning, material hierarchy, symmetry and garden relationship.",
+    "limits": "Descriptive source, not a measured survey.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "up-exterior",
+    "title": "UP Tourism: The Taj exteriors",
+    "url": "https://tajmahal.gov.in/the-taj-exteriors.aspx",
+    "status": "consulted",
+    "use": "Exterior architectural features.",
+    "limits": "Fine ornament is not copied or claimed exact.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "ignca-conservation",
+    "title": "IGNCA conservation scan 82052",
+    "url": "https://ignca.gov.in/Asi_data/82052.pdf",
+    "status": "downloaded_and_relevant_page_inspected",
+    "use": "PDF page 95, printed page 82: dimensions and well foundations.",
+    "limits": "176-page scan. Dimension conflicts are recorded in README; source PDF not redistributed.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "ignca-section",
+    "title": "IGNCA architecture scan 79132",
+    "url": "https://ignca.gov.in/Asi_data/79132.pdf",
+    "status": "downloaded_and_relevant_page_inspected",
+    "use": "PDF page 98, printed page 99, Fig. 109: published Taj Mahal section.",
+    "limits": "160-page scan. Visual proportion reference, not a traced or calibrated CAD drawing; PDF not redistributed.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "bl-album",
+    "title": "British Library: Stowe Or 17A",
+    "url": "https://searcharchives.bl.uk/catalog/032-003267573",
+    "status": "catalogue_consulted",
+    "use": "Album of plans and elevations, dated 1812\u20131815.",
+    "limits": "Research lead; not original construction blueprints; plate files not obtained.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "begley-desai",
+    "title": "Smithsonian catalogue: Taj Mahal, The Illumined Tomb",
+    "url": "https://www.si.edu/object/taj-mahal-illumined-tomb-anthology-seventeenth-century-mughal-and-european-documentary-sources%3Asiris_sil_393081",
+    "status": "catalogue_consulted",
+    "use": "1989 anthology of seventeenth-century Mughal and European documentary sources.",
+    "limits": "Full book not obtained or used as if read.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "street-view",
+    "title": "Google Street View: Taj Mahal",
+    "url": "https://www.google.com/maps/about/behind-the-scenes/streetview/treks/taj-mahal/",
+    "status": "reference_lead",
+    "use": "Modern visual reference.",
+    "limits": "No imagery extracted, distributed or used as a texture.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "leica",
+    "title": "Leica Geosystems: Digitising the mighty Taj Mahal",
+    "url": "https://leica-geosystems.com/en-in/about-us/news-room/customer-magazine/reporter-75/digitising-the-mighty-taj-mahal/digitising-the-mighty-taj-mahal_2",
+    "status": "reference_lead",
+    "use": "Evidence that survey capture has been undertaken.",
+    "limits": "No downloadable raw scan verified; no scan used.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "sketchfab",
+    "title": "THECUBEGUY: Taj Mahal model",
+    "url": "https://sketchfab.com/3d-models/taj-mahal-c8eb2e89098746898b94f0b556ecdefe",
+    "status": "evaluated_not_used",
+    "use": "Downloadable model candidate.",
+    "limits": "Not downloaded or incorporated; scene geometry is original.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  },
+  {
+    "id": "reference-project",
+    "title": "Sagrada Fam\u00edlia: Casa de Llum",
+    "url": "https://github.com/krishnerkar/sagrada-familia",
+    "status": "repository_inspected",
+    "use": "Inspiration for a film, editable Blender scenes, production scripts and frame evidence.",
+    "limits": "No assets or code copied. Its full production has additional local and licensed dependencies.",
+    "accessed": "2026-12-13",
+    "redistributed": false
+  }
+]

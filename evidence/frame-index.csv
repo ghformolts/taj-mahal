@@ -1,0 +1,2881 @@
+frame,seconds,shot,camera
+1,0.00000,01,01 / The riverbank
+2,0.04167,01,01 / The riverbank
+3,0.08333,01,01 / The riverbank
+4,0.12500,01,01 / The riverbank
+5,0.16667,01,01 / The riverbank
+6,0.20833,01,01 / The riverbank
+7,0.25000,01,01 / The riverbank
+8,0.29167,01,01 / The riverbank
+9,0.33333,01,01 / The riverbank
+10,0.37500,01,01 / The riverbank
+11,0.41667,01,01 / The riverbank
+12,0.45833,01,01 / The riverbank
+13,0.50000,01,01 / The riverbank
+14,0.54167,01,01 / The riverbank
+15,0.58333,01,01 / The riverbank
+16,0.62500,01,01 / The riverbank
+17,0.66667,01,01 / The riverbank
+18,0.70833,01,01 / The riverbank
+19,0.75000,01,01 / The riverbank
+20,0.79167,01,01 / The riverbank
+21,0.83333,01,01 / The riverbank
+22,0.87500,01,01 / The riverbank
+23,0.91667,01,01 / The riverbank
+24,0.95833,01,01 / The riverbank
+25,1.00000,01,01 / The riverbank
+26,1.04167,01,01 / The riverbank
+27,1.08333,01,01 / The riverbank
+28,1.12500,01,01 / The riverbank
+29,1.16667,01,01 / The riverbank
+30,1.20833,01,01 / The riverbank
+31,1.25000,01,01 / The riverbank
+32,1.29167,01,01 / The riverbank
+33,1.33333,01,01 / The riverbank
+34,1.37500,01,01 / The riverbank
+35,1.41667,01,01 / The riverbank
+36,1.45833,01,01 / The riverbank
+37,1.50000,01,01 / The riverbank
+38,1.54167,01,01 / The riverbank
+39,1.58333,01,01 / The riverbank
+40,1.62500,01,01 / The riverbank
+41,1.66667,01,01 / The riverbank
+42,1.70833,01,01 / The riverbank
+43,1.75000,01,01 / The riverbank
+44,1.79167,01,01 / The riverbank
+45,1.83333,01,01 / The riverbank
+46,1.87500,01,01 / The riverbank
+47,1.91667,01,01 / The riverbank
+48,1.95833,01,01 / The riverbank
+49,2.00000,01,01 / The riverbank
+50,2.04167,01,01 / The riverbank
+51,2.08333,01,01 / The riverbank
+52,2.12500,01,01 / The riverbank
+53,2.16667,01,01 / The riverbank
+54,2.20833,01,01 / The riverbank
+55,2.25000,01,01 / The riverbank
+56,2.29167,01,01 / The riverbank
+57,2.33333,01,01 / The riverbank
+58,2.37500,01,01 / The riverbank
+59,2.41667,01,01 / The riverbank
+60,2.45833,01,01 / The riverbank
+61,2.50000,01,01 / The riverbank
+62,2.54167,01,01 / The riverbank
+63,2.58333,01,01 / The riverbank
+64,2.62500,01,01 / The riverbank
+65,2.66667,01,01 / The riverbank
+66,2.70833,01,01 / The riverbank
+67,2.75000,01,01 / The riverbank
+68,2.79167,01,01 / The riverbank
+69,2.83333,01,01 / The riverbank
+70,2.87500,01,01 / The riverbank
+71,2.91667,01,01 / The riverbank
+72,2.95833,01,01 / The riverbank
+73,3.00000,01,01 / The riverbank
+74,3.04167,01,01 / The riverbank
+75,3.08333,01,01 / The riverbank
+76,3.12500,01,01 / The riverbank
+77,3.16667,01,01 / The riverbank
+78,3.20833,01,01 / The riverbank
+79,3.25000,01,01 / The riverbank
+80,3.29167,01,01 / The riverbank
+81,3.33333,01,01 / The riverbank
+82,3.37500,01,01 / The riverbank
+83,3.41667,01,01 / The riverbank
+84,3.45833,01,01 / The riverbank
+85,3.50000,01,01 / The riverbank
+86,3.54167,01,01 / The riverbank
+87,3.58333,01,01 / The riverbank
+88,3.62500,01,01 / The riverbank
+89,3.66667,01,01 / The riverbank
+90,3.70833,01,01 / The riverbank
+91,3.75000,01,01 / The riverbank
+92,3.79167,01,01 / The riverbank
+93,3.83333,01,01 / The riverbank
+94,3.87500,01,01 / The riverbank
+95,3.91667,01,01 / The riverbank
+96,3.95833,01,01 / The riverbank
+97,4.00000,01,01 / The riverbank
+98,4.04167,01,01 / The riverbank
+99,4.08333,01,01 / The riverbank
+100,4.12500,01,01 / The riverbank
+101,4.16667,01,01 / The riverbank
+102,4.20833,01,01 / The riverbank
+103,4.25000,01,01 / The riverbank
+104,4.29167,01,01 / The riverbank
+105,4.33333,01,01 / The riverbank
+106,4.37500,01,01 / The riverbank
+107,4.41667,01,01 / The riverbank
+108,4.45833,01,01 / The riverbank
+109,4.50000,01,01 / The riverbank
+110,4.54167,01,01 / The riverbank
+111,4.58333,01,01 / The riverbank
+112,4.62500,01,01 / The riverbank
+113,4.66667,01,01 / The riverbank
+114,4.70833,01,01 / The riverbank
+115,4.75000,01,01 / The riverbank
+116,4.79167,01,01 / The riverbank
+117,4.83333,01,01 / The riverbank
+118,4.87500,01,01 / The riverbank
+119,4.91667,01,01 / The riverbank
+120,4.95833,01,01 / The riverbank
+121,5.00000,01,01 / The riverbank
+122,5.04167,01,01 / The riverbank
+123,5.08333,01,01 / The riverbank
+124,5.12500,01,01 / The riverbank
+125,5.16667,01,01 / The riverbank
+126,5.20833,01,01 / The riverbank
+127,5.25000,01,01 / The riverbank
+128,5.29167,01,01 / The riverbank
+129,5.33333,01,01 / The riverbank
+130,5.37500,01,01 / The riverbank
+131,5.41667,01,01 / The riverbank
+132,5.45833,01,01 / The riverbank
+133,5.50000,01,01 / The riverbank
+134,5.54167,01,01 / The riverbank
+135,5.58333,01,01 / The riverbank
+136,5.62500,01,01 / The riverbank
+137,5.66667,01,01 / The riverbank
+138,5.70833,01,01 / The riverbank
+139,5.75000,01,01 / The riverbank
+140,5.79167,01,01 / The riverbank
+141,5.83333,01,01 / The riverbank
+142,5.87500,01,01 / The riverbank
+143,5.91667,01,01 / The riverbank
+144,5.95833,01,01 / The riverbank
+145,6.00000,01,01 / The riverbank
+146,6.04167,01,01 / The riverbank
+147,6.08333,01,01 / The riverbank
+148,6.12500,01,01 / The riverbank
+149,6.16667,01,01 / The riverbank
+150,6.20833,01,01 / The riverbank
+151,6.25000,01,01 / The riverbank
+152,6.29167,01,01 / The riverbank
+153,6.33333,01,01 / The riverbank
+154,6.37500,01,01 / The riverbank
+155,6.41667,01,01 / The riverbank
+156,6.45833,01,01 / The riverbank
+157,6.50000,01,01 / The riverbank
+158,6.54167,01,01 / The riverbank
+159,6.58333,01,01 / The riverbank
+160,6.62500,01,01 / The riverbank
+161,6.66667,01,01 / The riverbank
+162,6.70833,01,01 / The riverbank
+163,6.75000,01,01 / The riverbank
+164,6.79167,01,01 / The riverbank
+165,6.83333,01,01 / The riverbank
+166,6.87500,01,01 / The riverbank
+167,6.91667,01,01 / The riverbank
+168,6.95833,01,01 / The riverbank
+169,7.00000,01,01 / The riverbank
+170,7.04167,01,01 / The riverbank
+171,7.08333,01,01 / The riverbank
+172,7.12500,01,01 / The riverbank
+173,7.16667,01,01 / The riverbank
+174,7.20833,01,01 / The riverbank
+175,7.25000,01,01 / The riverbank
+176,7.29167,01,01 / The riverbank
+177,7.33333,01,01 / The riverbank
+178,7.37500,01,01 / The riverbank
+179,7.41667,01,01 / The riverbank
+180,7.45833,01,01 / The riverbank
+181,7.50000,01,01 / The riverbank
+182,7.54167,01,01 / The riverbank
+183,7.58333,01,01 / The riverbank
+184,7.62500,01,01 / The riverbank
+185,7.66667,01,01 / The riverbank
+186,7.70833,01,01 / The riverbank
+187,7.75000,01,01 / The riverbank
+188,7.79167,01,01 / The riverbank
+189,7.83333,01,01 / The riverbank
+190,7.87500,01,01 / The riverbank
+191,7.91667,01,01 / The riverbank
+192,7.95833,01,01 / The riverbank
+193,8.00000,02,02 / Foundations and terrace
+194,8.04167,02,02 / Foundations and terrace
+195,8.08333,02,02 / Foundations and terrace
+196,8.12500,02,02 / Foundations and terrace
+197,8.16667,02,02 / Foundations and terrace
+198,8.20833,02,02 / Foundations and terrace
+199,8.25000,02,02 / Foundations and terrace
+200,8.29167,02,02 / Foundations and terrace
+201,8.33333,02,02 / Foundations and terrace
+202,8.37500,02,02 / Foundations and terrace
+203,8.41667,02,02 / Foundations and terrace
+204,8.45833,02,02 / Foundations and terrace
+205,8.50000,02,02 / Foundations and terrace
+206,8.54167,02,02 / Foundations and terrace
+207,8.58333,02,02 / Foundations and terrace
+208,8.62500,02,02 / Foundations and terrace
+209,8.66667,02,02 / Foundations and terrace
+210,8.70833,02,02 / Foundations and terrace
+211,8.75000,02,02 / Foundations and terrace
+212,8.79167,02,02 / Foundations and terrace
+213,8.83333,02,02 / Foundations and terrace
+214,8.87500,02,02 / Foundations and terrace
+215,8.91667,02,02 / Foundations and terrace
+216,8.95833,02,02 / Foundations and terrace
+217,9.00000,02,02 / Foundations and terrace
+218,9.04167,02,02 / Foundations and terrace
+219,9.08333,02,02 / Foundations and terrace
+220,9.12500,02,02 / Foundations and terrace
+221,9.16667,02,02 / Foundations and terrace
+222,9.20833,02,02 / Foundations and terrace
+223,9.25000,02,02 / Foundations and terrace
+224,9.29167,02,02 / Foundations and terrace
+225,9.33333,02,02 / Foundations and terrace
+226,9.37500,02,02 / Foundations and terrace
+227,9.41667,02,02 / Foundations and terrace
+228,9.45833,02,02 / Foundations and terrace
+229,9.50000,02,02 / Foundations and terrace
+230,9.54167,02,02 / Foundations and terrace
+231,9.58333,02,02 / Foundations and terrace
+232,9.62500,02,02 / Foundations and terrace
+233,9.66667,02,02 / Foundations and terrace
+234,9.70833,02,02 / Foundations and terrace
+235,9.75000,02,02 / Foundations and terrace
+236,9.79167,02,02 / Foundations and terrace
+237,9.83333,02,02 / Foundations and terrace
+238,9.87500,02,02 / Foundations and terrace
+239,9.91667,02,02 / Foundations and terrace
+240,9.95833,02,02 / Foundations and terrace
+241,10.00000,02,02 / Foundations and terrace
+242,10.04167,02,02 / Foundations and terrace
+243,10.08333,02,02 / Foundations and terrace
+244,10.12500,02,02 / Foundations and terrace
+245,10.16667,02,02 / Foundations and terrace
+246,10.20833,02,02 / Foundations and terrace
+247,10.25000,02,02 / Foundations and terrace
+248,10.29167,02,02 / Foundations and terrace
+249,10.33333,02,02 / Foundations and terrace
+250,10.37500,02,02 / Foundations and terrace
+251,10.41667,02,02 / Foundations and terrace
+252,10.45833,02,02 / Foundations and terrace
+253,10.50000,02,02 / Foundations and terrace
+254,10.54167,02,02 / Foundations and terrace
+255,10.58333,02,02 / Foundations and terrace
+256,10.62500,02,02 / Foundations and terrace
+257,10.66667,02,02 / Foundations and terrace
+258,10.70833,02,02 / Foundations and terrace
+259,10.75000,02,02 / Foundations and terrace
+260,10.79167,02,02 / Foundations and terrace
+261,10.83333,02,02 / Foundations and terrace
+262,10.87500,02,02 / Foundations and terrace
+263,10.91667,02,02 / Foundations and terrace
+264,10.95833,02,02 / Foundations and terrace
+265,11.00000,02,02 / Foundations and terrace
+266,11.04167,02,02 / Foundations and terrace
+267,11.08333,02,02 / Foundations and terrace
+268,11.12500,02,02 / Foundations and terrace
+269,11.16667,02,02 / Foundations and terrace
+270,11.20833,02,02 / Foundations and terrace
+271,11.25000,02,02 / Foundations and terrace
+272,11.29167,02,02 / Foundations and terrace
+273,11.33333,02,02 / Foundations and terrace
+274,11.37500,02,02 / Foundations and terrace
+275,11.41667,02,02 / Foundations and terrace
+276,11.45833,02,02 / Foundations and terrace
+277,11.50000,02,02 / Foundations and terrace
+278,11.54167,02,02 / Foundations and terrace
+279,11.58333,02,02 / Foundations and terrace
+280,11.62500,02,02 / Foundations and terrace
+281,11.66667,02,02 / Foundations and terrace
+282,11.70833,02,02 / Foundations and terrace
+283,11.75000,02,02 / Foundations and terrace
+284,11.79167,02,02 / Foundations and terrace
+285,11.83333,02,02 / Foundations and terrace
+286,11.87500,02,02 / Foundations and terrace
+287,11.91667,02,02 / Foundations and terrace
+288,11.95833,02,02 / Foundations and terrace
+289,12.00000,02,02 / Foundations and terrace
+290,12.04167,02,02 / Foundations and terrace
+291,12.08333,02,02 / Foundations and terrace
+292,12.12500,02,02 / Foundations and terrace
+293,12.16667,02,02 / Foundations and terrace
+294,12.20833,02,02 / Foundations and terrace
+295,12.25000,02,02 / Foundations and terrace
+296,12.29167,02,02 / Foundations and terrace
+297,12.33333,02,02 / Foundations and terrace
+298,12.37500,02,02 / Foundations and terrace
+299,12.41667,02,02 / Foundations and terrace
+300,12.45833,02,02 / Foundations and terrace
+301,12.50000,02,02 / Foundations and terrace
+302,12.54167,02,02 / Foundations and terrace
+303,12.58333,02,02 / Foundations and terrace
+304,12.62500,02,02 / Foundations and terrace
+305,12.66667,02,02 / Foundations and terrace
+306,12.70833,02,02 / Foundations and terrace
+307,12.75000,02,02 / Foundations and terrace
+308,12.79167,02,02 / Foundations and terrace
+309,12.83333,02,02 / Foundations and terrace
+310,12.87500,02,02 / Foundations and terrace
+311,12.91667,02,02 / Foundations and terrace
+312,12.95833,02,02 / Foundations and terrace
+313,13.00000,02,02 / Foundations and terrace
+314,13.04167,02,02 / Foundations and terrace
+315,13.08333,02,02 / Foundations and terrace
+316,13.12500,02,02 / Foundations and terrace
+317,13.16667,02,02 / Foundations and terrace
+318,13.20833,02,02 / Foundations and terrace
+319,13.25000,02,02 / Foundations and terrace
+320,13.29167,02,02 / Foundations and terrace
+321,13.33333,02,02 / Foundations and terrace
+322,13.37500,02,02 / Foundations and terrace
+323,13.41667,02,02 / Foundations and terrace
+324,13.45833,02,02 / Foundations and terrace
+325,13.50000,02,02 / Foundations and terrace
+326,13.54167,02,02 / Foundations and terrace
+327,13.58333,02,02 / Foundations and terrace
+328,13.62500,02,02 / Foundations and terrace
+329,13.66667,02,02 / Foundations and terrace
+330,13.70833,02,02 / Foundations and terrace
+331,13.75000,02,02 / Foundations and terrace
+332,13.79167,02,02 / Foundations and terrace
+333,13.83333,02,02 / Foundations and terrace
+334,13.87500,02,02 / Foundations and terrace
+335,13.91667,02,02 / Foundations and terrace
+336,13.95833,02,02 / Foundations and terrace
+337,14.00000,02,02 / Foundations and terrace
+338,14.04167,02,02 / Foundations and terrace
+339,14.08333,02,02 / Foundations and terrace
+340,14.12500,02,02 / Foundations and terrace
+341,14.16667,02,02 / Foundations and terrace
+342,14.20833,02,02 / Foundations and terrace
+343,14.25000,02,02 / Foundations and terrace
+344,14.29167,02,02 / Foundations and terrace
+345,14.33333,02,02 / Foundations and terrace
+346,14.37500,02,02 / Foundations and terrace
+347,14.41667,02,02 / Foundations and terrace
+348,14.45833,02,02 / Foundations and terrace
+349,14.50000,02,02 / Foundations and terrace
+350,14.54167,02,02 / Foundations and terrace
+351,14.58333,02,02 / Foundations and terrace
+352,14.62500,02,02 / Foundations and terrace
+353,14.66667,02,02 / Foundations and terrace
+354,14.70833,02,02 / Foundations and terrace
+355,14.75000,02,02 / Foundations and terrace
+356,14.79167,02,02 / Foundations and terrace
+357,14.83333,02,02 / Foundations and terrace
+358,14.87500,02,02 / Foundations and terrace
+359,14.91667,02,02 / Foundations and terrace
+360,14.95833,02,02 / Foundations and terrace
+361,15.00000,02,02 / Foundations and terrace
+362,15.04167,02,02 / Foundations and terrace
+363,15.08333,02,02 / Foundations and terrace
+364,15.12500,02,02 / Foundations and terrace
+365,15.16667,02,02 / Foundations and terrace
+366,15.20833,02,02 / Foundations and terrace
+367,15.25000,02,02 / Foundations and terrace
+368,15.29167,02,02 / Foundations and terrace
+369,15.33333,02,02 / Foundations and terrace
+370,15.37500,02,02 / Foundations and terrace
+371,15.41667,02,02 / Foundations and terrace
+372,15.45833,02,02 / Foundations and terrace
+373,15.50000,02,02 / Foundations and terrace
+374,15.54167,02,02 / Foundations and terrace
+375,15.58333,02,02 / Foundations and terrace
+376,15.62500,02,02 / Foundations and terrace
+377,15.66667,02,02 / Foundations and terrace
+378,15.70833,02,02 / Foundations and terrace
+379,15.75000,02,02 / Foundations and terrace
+380,15.79167,02,02 / Foundations and terrace
+381,15.83333,02,02 / Foundations and terrace
+382,15.87500,02,02 / Foundations and terrace
+383,15.91667,02,02 / Foundations and terrace
+384,15.95833,02,02 / Foundations and terrace
+385,16.00000,02,02 / Foundations and terrace
+386,16.04167,02,02 / Foundations and terrace
+387,16.08333,02,02 / Foundations and terrace
+388,16.12500,02,02 / Foundations and terrace
+389,16.16667,02,02 / Foundations and terrace
+390,16.20833,02,02 / Foundations and terrace
+391,16.25000,02,02 / Foundations and terrace
+392,16.29167,02,02 / Foundations and terrace
+393,16.33333,02,02 / Foundations and terrace
+394,16.37500,02,02 / Foundations and terrace
+395,16.41667,02,02 / Foundations and terrace
+396,16.45833,02,02 / Foundations and terrace
+397,16.50000,02,02 / Foundations and terrace
+398,16.54167,02,02 / Foundations and terrace
+399,16.58333,02,02 / Foundations and terrace
+400,16.62500,02,02 / Foundations and terrace
+401,16.66667,02,02 / Foundations and terrace
+402,16.70833,02,02 / Foundations and terrace
+403,16.75000,02,02 / Foundations and terrace
+404,16.79167,02,02 / Foundations and terrace
+405,16.83333,02,02 / Foundations and terrace
+406,16.87500,02,02 / Foundations and terrace
+407,16.91667,02,02 / Foundations and terrace
+408,16.95833,02,02 / Foundations and terrace
+409,17.00000,02,02 / Foundations and terrace
+410,17.04167,02,02 / Foundations and terrace
+411,17.08333,02,02 / Foundations and terrace
+412,17.12500,02,02 / Foundations and terrace
+413,17.16667,02,02 / Foundations and terrace
+414,17.20833,02,02 / Foundations and terrace
+415,17.25000,02,02 / Foundations and terrace
+416,17.29167,02,02 / Foundations and terrace
+417,17.33333,02,02 / Foundations and terrace
+418,17.37500,02,02 / Foundations and terrace
+419,17.41667,02,02 / Foundations and terrace
+420,17.45833,02,02 / Foundations and terrace
+421,17.50000,02,02 / Foundations and terrace
+422,17.54167,02,02 / Foundations and terrace
+423,17.58333,02,02 / Foundations and terrace
+424,17.62500,02,02 / Foundations and terrace
+425,17.66667,02,02 / Foundations and terrace
+426,17.70833,02,02 / Foundations and terrace
+427,17.75000,02,02 / Foundations and terrace
+428,17.79167,02,02 / Foundations and terrace
+429,17.83333,02,02 / Foundations and terrace
+430,17.87500,02,02 / Foundations and terrace
+431,17.91667,02,02 / Foundations and terrace
+432,17.95833,02,02 / Foundations and terrace
+433,18.00000,02,02 / Foundations and terrace
+434,18.04167,02,02 / Foundations and terrace
+435,18.08333,02,02 / Foundations and terrace
+436,18.12500,02,02 / Foundations and terrace
+437,18.16667,02,02 / Foundations and terrace
+438,18.20833,02,02 / Foundations and terrace
+439,18.25000,02,02 / Foundations and terrace
+440,18.29167,02,02 / Foundations and terrace
+441,18.33333,02,02 / Foundations and terrace
+442,18.37500,02,02 / Foundations and terrace
+443,18.41667,02,02 / Foundations and terrace
+444,18.45833,02,02 / Foundations and terrace
+445,18.50000,02,02 / Foundations and terrace
+446,18.54167,02,02 / Foundations and terrace
+447,18.58333,02,02 / Foundations and terrace
+448,18.62500,02,02 / Foundations and terrace
+449,18.66667,02,02 / Foundations and terrace
+450,18.70833,02,02 / Foundations and terrace
+451,18.75000,02,02 / Foundations and terrace
+452,18.79167,02,02 / Foundations and terrace
+453,18.83333,02,02 / Foundations and terrace
+454,18.87500,02,02 / Foundations and terrace
+455,18.91667,02,02 / Foundations and terrace
+456,18.95833,02,02 / Foundations and terrace
+457,19.00000,02,02 / Foundations and terrace
+458,19.04167,02,02 / Foundations and terrace
+459,19.08333,02,02 / Foundations and terrace
+460,19.12500,02,02 / Foundations and terrace
+461,19.16667,02,02 / Foundations and terrace
+462,19.20833,02,02 / Foundations and terrace
+463,19.25000,02,02 / Foundations and terrace
+464,19.29167,02,02 / Foundations and terrace
+465,19.33333,02,02 / Foundations and terrace
+466,19.37500,02,02 / Foundations and terrace
+467,19.41667,02,02 / Foundations and terrace
+468,19.45833,02,02 / Foundations and terrace
+469,19.50000,02,02 / Foundations and terrace
+470,19.54167,02,02 / Foundations and terrace
+471,19.58333,02,02 / Foundations and terrace
+472,19.62500,02,02 / Foundations and terrace
+473,19.66667,02,02 / Foundations and terrace
+474,19.70833,02,02 / Foundations and terrace
+475,19.75000,02,02 / Foundations and terrace
+476,19.79167,02,02 / Foundations and terrace
+477,19.83333,02,02 / Foundations and terrace
+478,19.87500,02,02 / Foundations and terrace
+479,19.91667,02,02 / Foundations and terrace
+480,19.95833,02,02 / Foundations and terrace
+481,20.00000,03,03 / The mausoleum rises
+482,20.04167,03,03 / The mausoleum rises
+483,20.08333,03,03 / The mausoleum rises
+484,20.12500,03,03 / The mausoleum rises
+485,20.16667,03,03 / The mausoleum rises
+486,20.20833,03,03 / The mausoleum rises
+487,20.25000,03,03 / The mausoleum rises
+488,20.29167,03,03 / The mausoleum rises
+489,20.33333,03,03 / The mausoleum rises
+490,20.37500,03,03 / The mausoleum rises
+491,20.41667,03,03 / The mausoleum rises
+492,20.45833,03,03 / The mausoleum rises
+493,20.50000,03,03 / The mausoleum rises
+494,20.54167,03,03 / The mausoleum rises
+495,20.58333,03,03 / The mausoleum rises
+496,20.62500,03,03 / The mausoleum rises
+497,20.66667,03,03 / The mausoleum rises
+498,20.70833,03,03 / The mausoleum rises
+499,20.75000,03,03 / The mausoleum rises
+500,20.79167,03,03 / The mausoleum rises
+501,20.83333,03,03 / The mausoleum rises
+502,20.87500,03,03 / The mausoleum rises
+503,20.91667,03,03 / The mausoleum rises
+504,20.95833,03,03 / The mausoleum rises
+505,21.00000,03,03 / The mausoleum rises
+506,21.04167,03,03 / The mausoleum rises
+507,21.08333,03,03 / The mausoleum rises
+508,21.12500,03,03 / The mausoleum rises
+509,21.16667,03,03 / The mausoleum rises
+510,21.20833,03,03 / The mausoleum rises
+511,21.25000,03,03 / The mausoleum rises
+512,21.29167,03,03 / The mausoleum rises
+513,21.33333,03,03 / The mausoleum rises
+514,21.37500,03,03 / The mausoleum rises
+515,21.41667,03,03 / The mausoleum rises
+516,21.45833,03,03 / The mausoleum rises
+517,21.50000,03,03 / The mausoleum rises
+518,21.54167,03,03 / The mausoleum rises
+519,21.58333,03,03 / The mausoleum rises
+520,21.62500,03,03 / The mausoleum rises
+521,21.66667,03,03 / The mausoleum rises
+522,21.70833,03,03 / The mausoleum rises
+523,21.75000,03,03 / The mausoleum rises
+524,21.79167,03,03 / The mausoleum rises
+525,21.83333,03,03 / The mausoleum rises
+526,21.87500,03,03 / The mausoleum rises
+527,21.91667,03,03 / The mausoleum rises
+528,21.95833,03,03 / The mausoleum rises
+529,22.00000,03,03 / The mausoleum rises
+530,22.04167,03,03 / The mausoleum rises
+531,22.08333,03,03 / The mausoleum rises
+532,22.12500,03,03 / The mausoleum rises
+533,22.16667,03,03 / The mausoleum rises
+534,22.20833,03,03 / The mausoleum rises
+535,22.25000,03,03 / The mausoleum rises
+536,22.29167,03,03 / The mausoleum rises
+537,22.33333,03,03 / The mausoleum rises
+538,22.37500,03,03 / The mausoleum rises
+539,22.41667,03,03 / The mausoleum rises
+540,22.45833,03,03 / The mausoleum rises
+541,22.50000,03,03 / The mausoleum rises
+542,22.54167,03,03 / The mausoleum rises
+543,22.58333,03,03 / The mausoleum rises
+544,22.62500,03,03 / The mausoleum rises
+545,22.66667,03,03 / The mausoleum rises
+546,22.70833,03,03 / The mausoleum rises
+547,22.75000,03,03 / The mausoleum rises
+548,22.79167,03,03 / The mausoleum rises
+549,22.83333,03,03 / The mausoleum rises
+550,22.87500,03,03 / The mausoleum rises
+551,22.91667,03,03 / The mausoleum rises
+552,22.95833,03,03 / The mausoleum rises
+553,23.00000,03,03 / The mausoleum rises
+554,23.04167,03,03 / The mausoleum rises
+555,23.08333,03,03 / The mausoleum rises
+556,23.12500,03,03 / The mausoleum rises
+557,23.16667,03,03 / The mausoleum rises
+558,23.20833,03,03 / The mausoleum rises
+559,23.25000,03,03 / The mausoleum rises
+560,23.29167,03,03 / The mausoleum rises
+561,23.33333,03,03 / The mausoleum rises
+562,23.37500,03,03 / The mausoleum rises
+563,23.41667,03,03 / The mausoleum rises
+564,23.45833,03,03 / The mausoleum rises
+565,23.50000,03,03 / The mausoleum rises
+566,23.54167,03,03 / The mausoleum rises
+567,23.58333,03,03 / The mausoleum rises
+568,23.62500,03,03 / The mausoleum rises
+569,23.66667,03,03 / The mausoleum rises
+570,23.70833,03,03 / The mausoleum rises
+571,23.75000,03,03 / The mausoleum rises
+572,23.79167,03,03 / The mausoleum rises
+573,23.83333,03,03 / The mausoleum rises
+574,23.87500,03,03 / The mausoleum rises
+575,23.91667,03,03 / The mausoleum rises
+576,23.95833,03,03 / The mausoleum rises
+577,24.00000,03,03 / The mausoleum rises
+578,24.04167,03,03 / The mausoleum rises
+579,24.08333,03,03 / The mausoleum rises
+580,24.12500,03,03 / The mausoleum rises
+581,24.16667,03,03 / The mausoleum rises
+582,24.20833,03,03 / The mausoleum rises
+583,24.25000,03,03 / The mausoleum rises
+584,24.29167,03,03 / The mausoleum rises
+585,24.33333,03,03 / The mausoleum rises
+586,24.37500,03,03 / The mausoleum rises
+587,24.41667,03,03 / The mausoleum rises
+588,24.45833,03,03 / The mausoleum rises
+589,24.50000,03,03 / The mausoleum rises
+590,24.54167,03,03 / The mausoleum rises
+591,24.58333,03,03 / The mausoleum rises
+592,24.62500,03,03 / The mausoleum rises
+593,24.66667,03,03 / The mausoleum rises
+594,24.70833,03,03 / The mausoleum rises
+595,24.75000,03,03 / The mausoleum rises
+596,24.79167,03,03 / The mausoleum rises
+597,24.83333,03,03 / The mausoleum rises
+598,24.87500,03,03 / The mausoleum rises
+599,24.91667,03,03 / The mausoleum rises
+600,24.95833,03,03 / The mausoleum rises
+601,25.00000,03,03 / The mausoleum rises
+602,25.04167,03,03 / The mausoleum rises
+603,25.08333,03,03 / The mausoleum rises
+604,25.12500,03,03 / The mausoleum rises
+605,25.16667,03,03 / The mausoleum rises
+606,25.20833,03,03 / The mausoleum rises
+607,25.25000,03,03 / The mausoleum rises
+608,25.29167,03,03 / The mausoleum rises
+609,25.33333,03,03 / The mausoleum rises
+610,25.37500,03,03 / The mausoleum rises
+611,25.41667,03,03 / The mausoleum rises
+612,25.45833,03,03 / The mausoleum rises
+613,25.50000,03,03 / The mausoleum rises
+614,25.54167,03,03 / The mausoleum rises
+615,25.58333,03,03 / The mausoleum rises
+616,25.62500,03,03 / The mausoleum rises
+617,25.66667,03,03 / The mausoleum rises
+618,25.70833,03,03 / The mausoleum rises
+619,25.75000,03,03 / The mausoleum rises
+620,25.79167,03,03 / The mausoleum rises
+621,25.83333,03,03 / The mausoleum rises
+622,25.87500,03,03 / The mausoleum rises
+623,25.91667,03,03 / The mausoleum rises
+624,25.95833,03,03 / The mausoleum rises
+625,26.00000,03,03 / The mausoleum rises
+626,26.04167,03,03 / The mausoleum rises
+627,26.08333,03,03 / The mausoleum rises
+628,26.12500,03,03 / The mausoleum rises
+629,26.16667,03,03 / The mausoleum rises
+630,26.20833,03,03 / The mausoleum rises
+631,26.25000,03,03 / The mausoleum rises
+632,26.29167,03,03 / The mausoleum rises
+633,26.33333,03,03 / The mausoleum rises
+634,26.37500,03,03 / The mausoleum rises
+635,26.41667,03,03 / The mausoleum rises
+636,26.45833,03,03 / The mausoleum rises
+637,26.50000,03,03 / The mausoleum rises
+638,26.54167,03,03 / The mausoleum rises
+639,26.58333,03,03 / The mausoleum rises
+640,26.62500,03,03 / The mausoleum rises
+641,26.66667,03,03 / The mausoleum rises
+642,26.70833,03,03 / The mausoleum rises
+643,26.75000,03,03 / The mausoleum rises
+644,26.79167,03,03 / The mausoleum rises
+645,26.83333,03,03 / The mausoleum rises
+646,26.87500,03,03 / The mausoleum rises
+647,26.91667,03,03 / The mausoleum rises
+648,26.95833,03,03 / The mausoleum rises
+649,27.00000,03,03 / The mausoleum rises
+650,27.04167,03,03 / The mausoleum rises
+651,27.08333,03,03 / The mausoleum rises
+652,27.12500,03,03 / The mausoleum rises
+653,27.16667,03,03 / The mausoleum rises
+654,27.20833,03,03 / The mausoleum rises
+655,27.25000,03,03 / The mausoleum rises
+656,27.29167,03,03 / The mausoleum rises
+657,27.33333,03,03 / The mausoleum rises
+658,27.37500,03,03 / The mausoleum rises
+659,27.41667,03,03 / The mausoleum rises
+660,27.45833,03,03 / The mausoleum rises
+661,27.50000,03,03 / The mausoleum rises
+662,27.54167,03,03 / The mausoleum rises
+663,27.58333,03,03 / The mausoleum rises
+664,27.62500,03,03 / The mausoleum rises
+665,27.66667,03,03 / The mausoleum rises
+666,27.70833,03,03 / The mausoleum rises
+667,27.75000,03,03 / The mausoleum rises
+668,27.79167,03,03 / The mausoleum rises
+669,27.83333,03,03 / The mausoleum rises
+670,27.87500,03,03 / The mausoleum rises
+671,27.91667,03,03 / The mausoleum rises
+672,27.95833,03,03 / The mausoleum rises
+673,28.00000,03,03 / The mausoleum rises
+674,28.04167,03,03 / The mausoleum rises
+675,28.08333,03,03 / The mausoleum rises
+676,28.12500,03,03 / The mausoleum rises
+677,28.16667,03,03 / The mausoleum rises
+678,28.20833,03,03 / The mausoleum rises
+679,28.25000,03,03 / The mausoleum rises
+680,28.29167,03,03 / The mausoleum rises
+681,28.33333,03,03 / The mausoleum rises
+682,28.37500,03,03 / The mausoleum rises
+683,28.41667,03,03 / The mausoleum rises
+684,28.45833,03,03 / The mausoleum rises
+685,28.50000,03,03 / The mausoleum rises
+686,28.54167,03,03 / The mausoleum rises
+687,28.58333,03,03 / The mausoleum rises
+688,28.62500,03,03 / The mausoleum rises
+689,28.66667,03,03 / The mausoleum rises
+690,28.70833,03,03 / The mausoleum rises
+691,28.75000,03,03 / The mausoleum rises
+692,28.79167,03,03 / The mausoleum rises
+693,28.83333,03,03 / The mausoleum rises
+694,28.87500,03,03 / The mausoleum rises
+695,28.91667,03,03 / The mausoleum rises
+696,28.95833,03,03 / The mausoleum rises
+697,29.00000,03,03 / The mausoleum rises
+698,29.04167,03,03 / The mausoleum rises
+699,29.08333,03,03 / The mausoleum rises
+700,29.12500,03,03 / The mausoleum rises
+701,29.16667,03,03 / The mausoleum rises
+702,29.20833,03,03 / The mausoleum rises
+703,29.25000,03,03 / The mausoleum rises
+704,29.29167,03,03 / The mausoleum rises
+705,29.33333,03,03 / The mausoleum rises
+706,29.37500,03,03 / The mausoleum rises
+707,29.41667,03,03 / The mausoleum rises
+708,29.45833,03,03 / The mausoleum rises
+709,29.50000,03,03 / The mausoleum rises
+710,29.54167,03,03 / The mausoleum rises
+711,29.58333,03,03 / The mausoleum rises
+712,29.62500,03,03 / The mausoleum rises
+713,29.66667,03,03 / The mausoleum rises
+714,29.70833,03,03 / The mausoleum rises
+715,29.75000,03,03 / The mausoleum rises
+716,29.79167,03,03 / The mausoleum rises
+717,29.83333,03,03 / The mausoleum rises
+718,29.87500,03,03 / The mausoleum rises
+719,29.91667,03,03 / The mausoleum rises
+720,29.95833,03,03 / The mausoleum rises
+721,30.00000,03,03 / The mausoleum rises
+722,30.04167,03,03 / The mausoleum rises
+723,30.08333,03,03 / The mausoleum rises
+724,30.12500,03,03 / The mausoleum rises
+725,30.16667,03,03 / The mausoleum rises
+726,30.20833,03,03 / The mausoleum rises
+727,30.25000,03,03 / The mausoleum rises
+728,30.29167,03,03 / The mausoleum rises
+729,30.33333,03,03 / The mausoleum rises
+730,30.37500,03,03 / The mausoleum rises
+731,30.41667,03,03 / The mausoleum rises
+732,30.45833,03,03 / The mausoleum rises
+733,30.50000,03,03 / The mausoleum rises
+734,30.54167,03,03 / The mausoleum rises
+735,30.58333,03,03 / The mausoleum rises
+736,30.62500,03,03 / The mausoleum rises
+737,30.66667,03,03 / The mausoleum rises
+738,30.70833,03,03 / The mausoleum rises
+739,30.75000,03,03 / The mausoleum rises
+740,30.79167,03,03 / The mausoleum rises
+741,30.83333,03,03 / The mausoleum rises
+742,30.87500,03,03 / The mausoleum rises
+743,30.91667,03,03 / The mausoleum rises
+744,30.95833,03,03 / The mausoleum rises
+745,31.00000,03,03 / The mausoleum rises
+746,31.04167,03,03 / The mausoleum rises
+747,31.08333,03,03 / The mausoleum rises
+748,31.12500,03,03 / The mausoleum rises
+749,31.16667,03,03 / The mausoleum rises
+750,31.20833,03,03 / The mausoleum rises
+751,31.25000,03,03 / The mausoleum rises
+752,31.29167,03,03 / The mausoleum rises
+753,31.33333,03,03 / The mausoleum rises
+754,31.37500,03,03 / The mausoleum rises
+755,31.41667,03,03 / The mausoleum rises
+756,31.45833,03,03 / The mausoleum rises
+757,31.50000,03,03 / The mausoleum rises
+758,31.54167,03,03 / The mausoleum rises
+759,31.58333,03,03 / The mausoleum rises
+760,31.62500,03,03 / The mausoleum rises
+761,31.66667,03,03 / The mausoleum rises
+762,31.70833,03,03 / The mausoleum rises
+763,31.75000,03,03 / The mausoleum rises
+764,31.79167,03,03 / The mausoleum rises
+765,31.83333,03,03 / The mausoleum rises
+766,31.87500,03,03 / The mausoleum rises
+767,31.91667,03,03 / The mausoleum rises
+768,31.95833,03,03 / The mausoleum rises
+769,32.00000,03,03 / The mausoleum rises
+770,32.04167,03,03 / The mausoleum rises
+771,32.08333,03,03 / The mausoleum rises
+772,32.12500,03,03 / The mausoleum rises
+773,32.16667,03,03 / The mausoleum rises
+774,32.20833,03,03 / The mausoleum rises
+775,32.25000,03,03 / The mausoleum rises
+776,32.29167,03,03 / The mausoleum rises
+777,32.33333,03,03 / The mausoleum rises
+778,32.37500,03,03 / The mausoleum rises
+779,32.41667,03,03 / The mausoleum rises
+780,32.45833,03,03 / The mausoleum rises
+781,32.50000,03,03 / The mausoleum rises
+782,32.54167,03,03 / The mausoleum rises
+783,32.58333,03,03 / The mausoleum rises
+784,32.62500,03,03 / The mausoleum rises
+785,32.66667,03,03 / The mausoleum rises
+786,32.70833,03,03 / The mausoleum rises
+787,32.75000,03,03 / The mausoleum rises
+788,32.79167,03,03 / The mausoleum rises
+789,32.83333,03,03 / The mausoleum rises
+790,32.87500,03,03 / The mausoleum rises
+791,32.91667,03,03 / The mausoleum rises
+792,32.95833,03,03 / The mausoleum rises
+793,33.00000,03,03 / The mausoleum rises
+794,33.04167,03,03 / The mausoleum rises
+795,33.08333,03,03 / The mausoleum rises
+796,33.12500,03,03 / The mausoleum rises
+797,33.16667,03,03 / The mausoleum rises
+798,33.20833,03,03 / The mausoleum rises
+799,33.25000,03,03 / The mausoleum rises
+800,33.29167,03,03 / The mausoleum rises
+801,33.33333,03,03 / The mausoleum rises
+802,33.37500,03,03 / The mausoleum rises
+803,33.41667,03,03 / The mausoleum rises
+804,33.45833,03,03 / The mausoleum rises
+805,33.50000,03,03 / The mausoleum rises
+806,33.54167,03,03 / The mausoleum rises
+807,33.58333,03,03 / The mausoleum rises
+808,33.62500,03,03 / The mausoleum rises
+809,33.66667,03,03 / The mausoleum rises
+810,33.70833,03,03 / The mausoleum rises
+811,33.75000,03,03 / The mausoleum rises
+812,33.79167,03,03 / The mausoleum rises
+813,33.83333,03,03 / The mausoleum rises
+814,33.87500,03,03 / The mausoleum rises
+815,33.91667,03,03 / The mausoleum rises
+816,33.95833,03,03 / The mausoleum rises
+817,34.00000,03,03 / The mausoleum rises
+818,34.04167,03,03 / The mausoleum rises
+819,34.08333,03,03 / The mausoleum rises
+820,34.12500,03,03 / The mausoleum rises
+821,34.16667,03,03 / The mausoleum rises
+822,34.20833,03,03 / The mausoleum rises
+823,34.25000,03,03 / The mausoleum rises
+824,34.29167,03,03 / The mausoleum rises
+825,34.33333,03,03 / The mausoleum rises
+826,34.37500,03,03 / The mausoleum rises
+827,34.41667,03,03 / The mausoleum rises
+828,34.45833,03,03 / The mausoleum rises
+829,34.50000,03,03 / The mausoleum rises
+830,34.54167,03,03 / The mausoleum rises
+831,34.58333,03,03 / The mausoleum rises
+832,34.62500,03,03 / The mausoleum rises
+833,34.66667,03,03 / The mausoleum rises
+834,34.70833,03,03 / The mausoleum rises
+835,34.75000,03,03 / The mausoleum rises
+836,34.79167,03,03 / The mausoleum rises
+837,34.83333,03,03 / The mausoleum rises
+838,34.87500,03,03 / The mausoleum rises
+839,34.91667,03,03 / The mausoleum rises
+840,34.95833,03,03 / The mausoleum rises
+841,35.00000,03,03 / The mausoleum rises
+842,35.04167,03,03 / The mausoleum rises
+843,35.08333,03,03 / The mausoleum rises
+844,35.12500,03,03 / The mausoleum rises
+845,35.16667,03,03 / The mausoleum rises
+846,35.20833,03,03 / The mausoleum rises
+847,35.25000,03,03 / The mausoleum rises
+848,35.29167,03,03 / The mausoleum rises
+849,35.33333,03,03 / The mausoleum rises
+850,35.37500,03,03 / The mausoleum rises
+851,35.41667,03,03 / The mausoleum rises
+852,35.45833,03,03 / The mausoleum rises
+853,35.50000,03,03 / The mausoleum rises
+854,35.54167,03,03 / The mausoleum rises
+855,35.58333,03,03 / The mausoleum rises
+856,35.62500,03,03 / The mausoleum rises
+857,35.66667,03,03 / The mausoleum rises
+858,35.70833,03,03 / The mausoleum rises
+859,35.75000,03,03 / The mausoleum rises
+860,35.79167,03,03 / The mausoleum rises
+861,35.83333,03,03 / The mausoleum rises
+862,35.87500,03,03 / The mausoleum rises
+863,35.91667,03,03 / The mausoleum rises
+864,35.95833,03,03 / The mausoleum rises
+865,36.00000,03,03 / The mausoleum rises
+866,36.04167,03,03 / The mausoleum rises
+867,36.08333,03,03 / The mausoleum rises
+868,36.12500,03,03 / The mausoleum rises
+869,36.16667,03,03 / The mausoleum rises
+870,36.20833,03,03 / The mausoleum rises
+871,36.25000,03,03 / The mausoleum rises
+872,36.29167,03,03 / The mausoleum rises
+873,36.33333,03,03 / The mausoleum rises
+874,36.37500,03,03 / The mausoleum rises
+875,36.41667,03,03 / The mausoleum rises
+876,36.45833,03,03 / The mausoleum rises
+877,36.50000,03,03 / The mausoleum rises
+878,36.54167,03,03 / The mausoleum rises
+879,36.58333,03,03 / The mausoleum rises
+880,36.62500,03,03 / The mausoleum rises
+881,36.66667,03,03 / The mausoleum rises
+882,36.70833,03,03 / The mausoleum rises
+883,36.75000,03,03 / The mausoleum rises
+884,36.79167,03,03 / The mausoleum rises
+885,36.83333,03,03 / The mausoleum rises
+886,36.87500,03,03 / The mausoleum rises
+887,36.91667,03,03 / The mausoleum rises
+888,36.95833,03,03 / The mausoleum rises
+889,37.00000,03,03 / The mausoleum rises
+890,37.04167,03,03 / The mausoleum rises
+891,37.08333,03,03 / The mausoleum rises
+892,37.12500,03,03 / The mausoleum rises
+893,37.16667,03,03 / The mausoleum rises
+894,37.20833,03,03 / The mausoleum rises
+895,37.25000,03,03 / The mausoleum rises
+896,37.29167,03,03 / The mausoleum rises
+897,37.33333,03,03 / The mausoleum rises
+898,37.37500,03,03 / The mausoleum rises
+899,37.41667,03,03 / The mausoleum rises
+900,37.45833,03,03 / The mausoleum rises
+901,37.50000,03,03 / The mausoleum rises
+902,37.54167,03,03 / The mausoleum rises
+903,37.58333,03,03 / The mausoleum rises
+904,37.62500,03,03 / The mausoleum rises
+905,37.66667,03,03 / The mausoleum rises
+906,37.70833,03,03 / The mausoleum rises
+907,37.75000,03,03 / The mausoleum rises
+908,37.79167,03,03 / The mausoleum rises
+909,37.83333,03,03 / The mausoleum rises
+910,37.87500,03,03 / The mausoleum rises
+911,37.91667,03,03 / The mausoleum rises
+912,37.95833,03,03 / The mausoleum rises
+913,38.00000,03,03 / The mausoleum rises
+914,38.04167,03,03 / The mausoleum rises
+915,38.08333,03,03 / The mausoleum rises
+916,38.12500,03,03 / The mausoleum rises
+917,38.16667,03,03 / The mausoleum rises
+918,38.20833,03,03 / The mausoleum rises
+919,38.25000,03,03 / The mausoleum rises
+920,38.29167,03,03 / The mausoleum rises
+921,38.33333,03,03 / The mausoleum rises
+922,38.37500,03,03 / The mausoleum rises
+923,38.41667,03,03 / The mausoleum rises
+924,38.45833,03,03 / The mausoleum rises
+925,38.50000,03,03 / The mausoleum rises
+926,38.54167,03,03 / The mausoleum rises
+927,38.58333,03,03 / The mausoleum rises
+928,38.62500,03,03 / The mausoleum rises
+929,38.66667,03,03 / The mausoleum rises
+930,38.70833,03,03 / The mausoleum rises
+931,38.75000,03,03 / The mausoleum rises
+932,38.79167,03,03 / The mausoleum rises
+933,38.83333,03,03 / The mausoleum rises
+934,38.87500,03,03 / The mausoleum rises
+935,38.91667,03,03 / The mausoleum rises
+936,38.95833,03,03 / The mausoleum rises
+937,39.00000,04,04 / Arches and masonry
+938,39.04167,04,04 / Arches and masonry
+939,39.08333,04,04 / Arches and masonry
+940,39.12500,04,04 / Arches and masonry
+941,39.16667,04,04 / Arches and masonry
+942,39.20833,04,04 / Arches and masonry
+943,39.25000,04,04 / Arches and masonry
+944,39.29167,04,04 / Arches and masonry
+945,39.33333,04,04 / Arches and masonry
+946,39.37500,04,04 / Arches and masonry
+947,39.41667,04,04 / Arches and masonry
+948,39.45833,04,04 / Arches and masonry
+949,39.50000,04,04 / Arches and masonry
+950,39.54167,04,04 / Arches and masonry
+951,39.58333,04,04 / Arches and masonry
+952,39.62500,04,04 / Arches and masonry
+953,39.66667,04,04 / Arches and masonry
+954,39.70833,04,04 / Arches and masonry
+955,39.75000,04,04 / Arches and masonry
+956,39.79167,04,04 / Arches and masonry
+957,39.83333,04,04 / Arches and masonry
+958,39.87500,04,04 / Arches and masonry
+959,39.91667,04,04 / Arches and masonry
+960,39.95833,04,04 / Arches and masonry
+961,40.00000,04,04 / Arches and masonry
+962,40.04167,04,04 / Arches and masonry
+963,40.08333,04,04 / Arches and masonry
+964,40.12500,04,04 / Arches and masonry
+965,40.16667,04,04 / Arches and masonry
+966,40.20833,04,04 / Arches and masonry
+967,40.25000,04,04 / Arches and masonry
+968,40.29167,04,04 / Arches and masonry
+969,40.33333,04,04 / Arches and masonry
+970,40.37500,04,04 / Arches and masonry
+971,40.41667,04,04 / Arches and masonry
+972,40.45833,04,04 / Arches and masonry
+973,40.50000,04,04 / Arches and masonry
+974,40.54167,04,04 / Arches and masonry
+975,40.58333,04,04 / Arches and masonry
+976,40.62500,04,04 / Arches and masonry
+977,40.66667,04,04 / Arches and masonry
+978,40.70833,04,04 / Arches and masonry
+979,40.75000,04,04 / Arches and masonry
+980,40.79167,04,04 / Arches and masonry
+981,40.83333,04,04 / Arches and masonry
+982,40.87500,04,04 / Arches and masonry
+983,40.91667,04,04 / Arches and masonry
+984,40.95833,04,04 / Arches and masonry
+985,41.00000,04,04 / Arches and masonry
+986,41.04167,04,04 / Arches and masonry
+987,41.08333,04,04 / Arches and masonry
+988,41.12500,04,04 / Arches and masonry
+989,41.16667,04,04 / Arches and masonry
+990,41.20833,04,04 / Arches and masonry
+991,41.25000,04,04 / Arches and masonry
+992,41.29167,04,04 / Arches and masonry
+993,41.33333,04,04 / Arches and masonry
+994,41.37500,04,04 / Arches and masonry
+995,41.41667,04,04 / Arches and masonry
+996,41.45833,04,04 / Arches and masonry
+997,41.50000,04,04 / Arches and masonry
+998,41.54167,04,04 / Arches and masonry
+999,41.58333,04,04 / Arches and masonry
+1000,41.62500,04,04 / Arches and masonry
+1001,41.66667,04,04 / Arches and masonry
+1002,41.70833,04,04 / Arches and masonry
+1003,41.75000,04,04 / Arches and masonry
+1004,41.79167,04,04 / Arches and masonry
+1005,41.83333,04,04 / Arches and masonry
+1006,41.87500,04,04 / Arches and masonry
+1007,41.91667,04,04 / Arches and masonry
+1008,41.95833,04,04 / Arches and masonry
+1009,42.00000,04,04 / Arches and masonry
+1010,42.04167,04,04 / Arches and masonry
+1011,42.08333,04,04 / Arches and masonry
+1012,42.12500,04,04 / Arches and masonry
+1013,42.16667,04,04 / Arches and masonry
+1014,42.20833,04,04 / Arches and masonry
+1015,42.25000,04,04 / Arches and masonry
+1016,42.29167,04,04 / Arches and masonry
+1017,42.33333,04,04 / Arches and masonry
+1018,42.37500,04,04 / Arches and masonry
+1019,42.41667,04,04 / Arches and masonry
+1020,42.45833,04,04 / Arches and masonry
+1021,42.50000,04,04 / Arches and masonry
+1022,42.54167,04,04 / Arches and masonry
+1023,42.58333,04,04 / Arches and masonry
+1024,42.62500,04,04 / Arches and masonry
+1025,42.66667,04,04 / Arches and masonry
+1026,42.70833,04,04 / Arches and masonry
+1027,42.75000,04,04 / Arches and masonry
+1028,42.79167,04,04 / Arches and masonry
+1029,42.83333,04,04 / Arches and masonry
+1030,42.87500,04,04 / Arches and masonry
+1031,42.91667,04,04 / Arches and masonry
+1032,42.95833,04,04 / Arches and masonry
+1033,43.00000,04,04 / Arches and masonry
+1034,43.04167,04,04 / Arches and masonry
+1035,43.08333,04,04 / Arches and masonry
+1036,43.12500,04,04 / Arches and masonry
+1037,43.16667,04,04 / Arches and masonry
+1038,43.20833,04,04 / Arches and masonry
+1039,43.25000,04,04 / Arches and masonry
+1040,43.29167,04,04 / Arches and masonry
+1041,43.33333,04,04 / Arches and masonry
+1042,43.37500,04,04 / Arches and masonry
+1043,43.41667,04,04 / Arches and masonry
+1044,43.45833,04,04 / Arches and masonry
+1045,43.50000,04,04 / Arches and masonry
+1046,43.54167,04,04 / Arches and masonry
+1047,43.58333,04,04 / Arches and masonry
+1048,43.62500,04,04 / Arches and masonry
+1049,43.66667,04,04 / Arches and masonry
+1050,43.70833,04,04 / Arches and masonry
+1051,43.75000,04,04 / Arches and masonry
+1052,43.79167,04,04 / Arches and masonry
+1053,43.83333,04,04 / Arches and masonry
+1054,43.87500,04,04 / Arches and masonry
+1055,43.91667,04,04 / Arches and masonry
+1056,43.95833,04,04 / Arches and masonry
+1057,44.00000,04,04 / Arches and masonry
+1058,44.04167,04,04 / Arches and masonry
+1059,44.08333,04,04 / Arches and masonry
+1060,44.12500,04,04 / Arches and masonry
+1061,44.16667,04,04 / Arches and masonry
+1062,44.20833,04,04 / Arches and masonry
+1063,44.25000,04,04 / Arches and masonry
+1064,44.29167,04,04 / Arches and masonry
+1065,44.33333,04,04 / Arches and masonry
+1066,44.37500,04,04 / Arches and masonry
+1067,44.41667,04,04 / Arches and masonry
+1068,44.45833,04,04 / Arches and masonry
+1069,44.50000,04,04 / Arches and masonry
+1070,44.54167,04,04 / Arches and masonry
+1071,44.58333,04,04 / Arches and masonry
+1072,44.62500,04,04 / Arches and masonry
+1073,44.66667,04,04 / Arches and masonry
+1074,44.70833,04,04 / Arches and masonry
+1075,44.75000,04,04 / Arches and masonry
+1076,44.79167,04,04 / Arches and masonry
+1077,44.83333,04,04 / Arches and masonry
+1078,44.87500,04,04 / Arches and masonry
+1079,44.91667,04,04 / Arches and masonry
+1080,44.95833,04,04 / Arches and masonry
+1081,45.00000,04,04 / Arches and masonry
+1082,45.04167,04,04 / Arches and masonry
+1083,45.08333,04,04 / Arches and masonry
+1084,45.12500,04,04 / Arches and masonry
+1085,45.16667,04,04 / Arches and masonry
+1086,45.20833,04,04 / Arches and masonry
+1087,45.25000,04,04 / Arches and masonry
+1088,45.29167,04,04 / Arches and masonry
+1089,45.33333,04,04 / Arches and masonry
+1090,45.37500,04,04 / Arches and masonry
+1091,45.41667,04,04 / Arches and masonry
+1092,45.45833,04,04 / Arches and masonry
+1093,45.50000,04,04 / Arches and masonry
+1094,45.54167,04,04 / Arches and masonry
+1095,45.58333,04,04 / Arches and masonry
+1096,45.62500,04,04 / Arches and masonry
+1097,45.66667,04,04 / Arches and masonry
+1098,45.70833,04,04 / Arches and masonry
+1099,45.75000,04,04 / Arches and masonry
+1100,45.79167,04,04 / Arches and masonry
+1101,45.83333,04,04 / Arches and masonry
+1102,45.87500,04,04 / Arches and masonry
+1103,45.91667,04,04 / Arches and masonry
+1104,45.95833,04,04 / Arches and masonry
+1105,46.00000,04,04 / Arches and masonry
+1106,46.04167,04,04 / Arches and masonry
+1107,46.08333,04,04 / Arches and masonry
+1108,46.12500,04,04 / Arches and masonry
+1109,46.16667,04,04 / Arches and masonry
+1110,46.20833,04,04 / Arches and masonry
+1111,46.25000,04,04 / Arches and masonry
+1112,46.29167,04,04 / Arches and masonry
+1113,46.33333,04,04 / Arches and masonry
+1114,46.37500,04,04 / Arches and masonry
+1115,46.41667,04,04 / Arches and masonry
+1116,46.45833,04,04 / Arches and masonry
+1117,46.50000,04,04 / Arches and masonry
+1118,46.54167,04,04 / Arches and masonry
+1119,46.58333,04,04 / Arches and masonry
+1120,46.62500,04,04 / Arches and masonry
+1121,46.66667,04,04 / Arches and masonry
+1122,46.70833,04,04 / Arches and masonry
+1123,46.75000,04,04 / Arches and masonry
+1124,46.79167,04,04 / Arches and masonry
+1125,46.83333,04,04 / Arches and masonry
+1126,46.87500,04,04 / Arches and masonry
+1127,46.91667,04,04 / Arches and masonry
+1128,46.95833,04,04 / Arches and masonry
+1129,47.00000,04,04 / Arches and masonry
+1130,47.04167,04,04 / Arches and masonry
+1131,47.08333,04,04 / Arches and masonry
+1132,47.12500,04,04 / Arches and masonry
+1133,47.16667,04,04 / Arches and masonry
+1134,47.20833,04,04 / Arches and masonry
+1135,47.25000,04,04 / Arches and masonry
+1136,47.29167,04,04 / Arches and masonry
+1137,47.33333,04,04 / Arches and masonry
+1138,47.37500,04,04 / Arches and masonry
+1139,47.41667,04,04 / Arches and masonry
+1140,47.45833,04,04 / Arches and masonry
+1141,47.50000,04,04 / Arches and masonry
+1142,47.54167,04,04 / Arches and masonry
+1143,47.58333,04,04 / Arches and masonry
+1144,47.62500,04,04 / Arches and masonry
+1145,47.66667,04,04 / Arches and masonry
+1146,47.70833,04,04 / Arches and masonry
+1147,47.75000,04,04 / Arches and masonry
+1148,47.79167,04,04 / Arches and masonry
+1149,47.83333,04,04 / Arches and masonry
+1150,47.87500,04,04 / Arches and masonry
+1151,47.91667,04,04 / Arches and masonry
+1152,47.95833,04,04 / Arches and masonry
+1153,48.00000,04,04 / Arches and masonry
+1154,48.04167,04,04 / Arches and masonry
+1155,48.08333,04,04 / Arches and masonry
+1156,48.12500,04,04 / Arches and masonry
+1157,48.16667,04,04 / Arches and masonry
+1158,48.20833,04,04 / Arches and masonry
+1159,48.25000,04,04 / Arches and masonry
+1160,48.29167,04,04 / Arches and masonry
+1161,48.33333,04,04 / Arches and masonry
+1162,48.37500,04,04 / Arches and masonry
+1163,48.41667,04,04 / Arches and masonry
+1164,48.45833,04,04 / Arches and masonry
+1165,48.50000,04,04 / Arches and masonry
+1166,48.54167,04,04 / Arches and masonry
+1167,48.58333,04,04 / Arches and masonry
+1168,48.62500,04,04 / Arches and masonry
+1169,48.66667,04,04 / Arches and masonry
+1170,48.70833,04,04 / Arches and masonry
+1171,48.75000,04,04 / Arches and masonry
+1172,48.79167,04,04 / Arches and masonry
+1173,48.83333,04,04 / Arches and masonry
+1174,48.87500,04,04 / Arches and masonry
+1175,48.91667,04,04 / Arches and masonry
+1176,48.95833,04,04 / Arches and masonry
+1177,49.00000,04,04 / Arches and masonry
+1178,49.04167,04,04 / Arches and masonry
+1179,49.08333,04,04 / Arches and masonry
+1180,49.12500,04,04 / Arches and masonry
+1181,49.16667,04,04 / Arches and masonry
+1182,49.20833,04,04 / Arches and masonry
+1183,49.25000,04,04 / Arches and masonry
+1184,49.29167,04,04 / Arches and masonry
+1185,49.33333,04,04 / Arches and masonry
+1186,49.37500,04,04 / Arches and masonry
+1187,49.41667,04,04 / Arches and masonry
+1188,49.45833,04,04 / Arches and masonry
+1189,49.50000,04,04 / Arches and masonry
+1190,49.54167,04,04 / Arches and masonry
+1191,49.58333,04,04 / Arches and masonry
+1192,49.62500,04,04 / Arches and masonry
+1193,49.66667,04,04 / Arches and masonry
+1194,49.70833,04,04 / Arches and masonry
+1195,49.75000,04,04 / Arches and masonry
+1196,49.79167,04,04 / Arches and masonry
+1197,49.83333,04,04 / Arches and masonry
+1198,49.87500,04,04 / Arches and masonry
+1199,49.91667,04,04 / Arches and masonry
+1200,49.95833,04,04 / Arches and masonry
+1201,50.00000,04,04 / Arches and masonry
+1202,50.04167,04,04 / Arches and masonry
+1203,50.08333,04,04 / Arches and masonry
+1204,50.12500,04,04 / Arches and masonry
+1205,50.16667,04,04 / Arches and masonry
+1206,50.20833,04,04 / Arches and masonry
+1207,50.25000,04,04 / Arches and masonry
+1208,50.29167,04,04 / Arches and masonry
+1209,50.33333,04,04 / Arches and masonry
+1210,50.37500,04,04 / Arches and masonry
+1211,50.41667,04,04 / Arches and masonry
+1212,50.45833,04,04 / Arches and masonry
+1213,50.50000,04,04 / Arches and masonry
+1214,50.54167,04,04 / Arches and masonry
+1215,50.58333,04,04 / Arches and masonry
+1216,50.62500,04,04 / Arches and masonry
+1217,50.66667,04,04 / Arches and masonry
+1218,50.70833,04,04 / Arches and masonry
+1219,50.75000,04,04 / Arches and masonry
+1220,50.79167,04,04 / Arches and masonry
+1221,50.83333,04,04 / Arches and masonry
+1222,50.87500,04,04 / Arches and masonry
+1223,50.91667,04,04 / Arches and masonry
+1224,50.95833,04,04 / Arches and masonry
+1225,51.00000,05,05 / The great dome
+1226,51.04167,05,05 / The great dome
+1227,51.08333,05,05 / The great dome
+1228,51.12500,05,05 / The great dome
+1229,51.16667,05,05 / The great dome
+1230,51.20833,05,05 / The great dome
+1231,51.25000,05,05 / The great dome
+1232,51.29167,05,05 / The great dome
+1233,51.33333,05,05 / The great dome
+1234,51.37500,05,05 / The great dome
+1235,51.41667,05,05 / The great dome
+1236,51.45833,05,05 / The great dome
+1237,51.50000,05,05 / The great dome
+1238,51.54167,05,05 / The great dome
+1239,51.58333,05,05 / The great dome
+1240,51.62500,05,05 / The great dome
+1241,51.66667,05,05 / The great dome
+1242,51.70833,05,05 / The great dome
+1243,51.75000,05,05 / The great dome
+1244,51.79167,05,05 / The great dome
+1245,51.83333,05,05 / The great dome
+1246,51.87500,05,05 / The great dome
+1247,51.91667,05,05 / The great dome
+1248,51.95833,05,05 / The great dome
+1249,52.00000,05,05 / The great dome
+1250,52.04167,05,05 / The great dome
+1251,52.08333,05,05 / The great dome
+1252,52.12500,05,05 / The great dome
+1253,52.16667,05,05 / The great dome
+1254,52.20833,05,05 / The great dome
+1255,52.25000,05,05 / The great dome
+1256,52.29167,05,05 / The great dome
+1257,52.33333,05,05 / The great dome
+1258,52.37500,05,05 / The great dome
+1259,52.41667,05,05 / The great dome
+1260,52.45833,05,05 / The great dome
+1261,52.50000,05,05 / The great dome
+1262,52.54167,05,05 / The great dome
+1263,52.58333,05,05 / The great dome
+1264,52.62500,05,05 / The great dome
+1265,52.66667,05,05 / The great dome
+1266,52.70833,05,05 / The great dome
+1267,52.75000,05,05 / The great dome
+1268,52.79167,05,05 / The great dome
+1269,52.83333,05,05 / The great dome
+1270,52.87500,05,05 / The great dome
+1271,52.91667,05,05 / The great dome
+1272,52.95833,05,05 / The great dome
+1273,53.00000,05,05 / The great dome
+1274,53.04167,05,05 / The great dome
+1275,53.08333,05,05 / The great dome
+1276,53.12500,05,05 / The great dome
+1277,53.16667,05,05 / The great dome
+1278,53.20833,05,05 / The great dome
+1279,53.25000,05,05 / The great dome
+1280,53.29167,05,05 / The great dome
+1281,53.33333,05,05 / The great dome
+1282,53.37500,05,05 / The great dome
+1283,53.41667,05,05 / The great dome
+1284,53.45833,05,05 / The great dome
+1285,53.50000,05,05 / The great dome
+1286,53.54167,05,05 / The great dome
+1287,53.58333,05,05 / The great dome
+1288,53.62500,05,05 / The great dome
+1289,53.66667,05,05 / The great dome
+1290,53.70833,05,05 / The great dome
+1291,53.75000,05,05 / The great dome
+1292,53.79167,05,05 / The great dome
+1293,53.83333,05,05 / The great dome
+1294,53.87500,05,05 / The great dome
+1295,53.91667,05,05 / The great dome
+1296,53.95833,05,05 / The great dome
+1297,54.00000,05,05 / The great dome
+1298,54.04167,05,05 / The great dome
+1299,54.08333,05,05 / The great dome
+1300,54.12500,05,05 / The great dome
+1301,54.16667,05,05 / The great dome
+1302,54.20833,05,05 / The great dome
+1303,54.25000,05,05 / The great dome
+1304,54.29167,05,05 / The great dome
+1305,54.33333,05,05 / The great dome
+1306,54.37500,05,05 / The great dome
+1307,54.41667,05,05 / The great dome
+1308,54.45833,05,05 / The great dome
+1309,54.50000,05,05 / The great dome
+1310,54.54167,05,05 / The great dome
+1311,54.58333,05,05 / The great dome
+1312,54.62500,05,05 / The great dome
+1313,54.66667,05,05 / The great dome
+1314,54.70833,05,05 / The great dome
+1315,54.75000,05,05 / The great dome
+1316,54.79167,05,05 / The great dome
+1317,54.83333,05,05 / The great dome
+1318,54.87500,05,05 / The great dome
+1319,54.91667,05,05 / The great dome
+1320,54.95833,05,05 / The great dome
+1321,55.00000,05,05 / The great dome
+1322,55.04167,05,05 / The great dome
+1323,55.08333,05,05 / The great dome
+1324,55.12500,05,05 / The great dome
+1325,55.16667,05,05 / The great dome
+1326,55.20833,05,05 / The great dome
+1327,55.25000,05,05 / The great dome
+1328,55.29167,05,05 / The great dome
+1329,55.33333,05,05 / The great dome
+1330,55.37500,05,05 / The great dome
+1331,55.41667,05,05 / The great dome
+1332,55.45833,05,05 / The great dome
+1333,55.50000,05,05 / The great dome
+1334,55.54167,05,05 / The great dome
+1335,55.58333,05,05 / The great dome
+1336,55.62500,05,05 / The great dome
+1337,55.66667,05,05 / The great dome
+1338,55.70833,05,05 / The great dome
+1339,55.75000,05,05 / The great dome
+1340,55.79167,05,05 / The great dome
+1341,55.83333,05,05 / The great dome
+1342,55.87500,05,05 / The great dome
+1343,55.91667,05,05 / The great dome
+1344,55.95833,05,05 / The great dome
+1345,56.00000,05,05 / The great dome
+1346,56.04167,05,05 / The great dome
+1347,56.08333,05,05 / The great dome
+1348,56.12500,05,05 / The great dome
+1349,56.16667,05,05 / The great dome
+1350,56.20833,05,05 / The great dome
+1351,56.25000,05,05 / The great dome
+1352,56.29167,05,05 / The great dome
+1353,56.33333,05,05 / The great dome
+1354,56.37500,05,05 / The great dome
+1355,56.41667,05,05 / The great dome
+1356,56.45833,05,05 / The great dome
+1357,56.50000,05,05 / The great dome
+1358,56.54167,05,05 / The great dome
+1359,56.58333,05,05 / The great dome
+1360,56.62500,05,05 / The great dome
+1361,56.66667,05,05 / The great dome
+1362,56.70833,05,05 / The great dome
+1363,56.75000,05,05 / The great dome
+1364,56.79167,05,05 / The great dome
+1365,56.83333,05,05 / The great dome
+1366,56.87500,05,05 / The great dome
+1367,56.91667,05,05 / The great dome
+1368,56.95833,05,05 / The great dome
+1369,57.00000,05,05 / The great dome
+1370,57.04167,05,05 / The great dome
+1371,57.08333,05,05 / The great dome
+1372,57.12500,05,05 / The great dome
+1373,57.16667,05,05 / The great dome
+1374,57.20833,05,05 / The great dome
+1375,57.25000,05,05 / The great dome
+1376,57.29167,05,05 / The great dome
+1377,57.33333,05,05 / The great dome
+1378,57.37500,05,05 / The great dome
+1379,57.41667,05,05 / The great dome
+1380,57.45833,05,05 / The great dome
+1381,57.50000,05,05 / The great dome
+1382,57.54167,05,05 / The great dome
+1383,57.58333,05,05 / The great dome
+1384,57.62500,05,05 / The great dome
+1385,57.66667,05,05 / The great dome
+1386,57.70833,05,05 / The great dome
+1387,57.75000,05,05 / The great dome
+1388,57.79167,05,05 / The great dome
+1389,57.83333,05,05 / The great dome
+1390,57.87500,05,05 / The great dome
+1391,57.91667,05,05 / The great dome
+1392,57.95833,05,05 / The great dome
+1393,58.00000,05,05 / The great dome
+1394,58.04167,05,05 / The great dome
+1395,58.08333,05,05 / The great dome
+1396,58.12500,05,05 / The great dome
+1397,58.16667,05,05 / The great dome
+1398,58.20833,05,05 / The great dome
+1399,58.25000,05,05 / The great dome
+1400,58.29167,05,05 / The great dome
+1401,58.33333,05,05 / The great dome
+1402,58.37500,05,05 / The great dome
+1403,58.41667,05,05 / The great dome
+1404,58.45833,05,05 / The great dome
+1405,58.50000,05,05 / The great dome
+1406,58.54167,05,05 / The great dome
+1407,58.58333,05,05 / The great dome
+1408,58.62500,05,05 / The great dome
+1409,58.66667,05,05 / The great dome
+1410,58.70833,05,05 / The great dome
+1411,58.75000,05,05 / The great dome
+1412,58.79167,05,05 / The great dome
+1413,58.83333,05,05 / The great dome
+1414,58.87500,05,05 / The great dome
+1415,58.91667,05,05 / The great dome
+1416,58.95833,05,05 / The great dome
+1417,59.00000,05,05 / The great dome
+1418,59.04167,05,05 / The great dome
+1419,59.08333,05,05 / The great dome
+1420,59.12500,05,05 / The great dome
+1421,59.16667,05,05 / The great dome
+1422,59.20833,05,05 / The great dome
+1423,59.25000,05,05 / The great dome
+1424,59.29167,05,05 / The great dome
+1425,59.33333,05,05 / The great dome
+1426,59.37500,05,05 / The great dome
+1427,59.41667,05,05 / The great dome
+1428,59.45833,05,05 / The great dome
+1429,59.50000,05,05 / The great dome
+1430,59.54167,05,05 / The great dome
+1431,59.58333,05,05 / The great dome
+1432,59.62500,05,05 / The great dome
+1433,59.66667,05,05 / The great dome
+1434,59.70833,05,05 / The great dome
+1435,59.75000,05,05 / The great dome
+1436,59.79167,05,05 / The great dome
+1437,59.83333,05,05 / The great dome
+1438,59.87500,05,05 / The great dome
+1439,59.91667,05,05 / The great dome
+1440,59.95833,05,05 / The great dome
+1441,60.00000,05,05 / The great dome
+1442,60.04167,05,05 / The great dome
+1443,60.08333,05,05 / The great dome
+1444,60.12500,05,05 / The great dome
+1445,60.16667,05,05 / The great dome
+1446,60.20833,05,05 / The great dome
+1447,60.25000,05,05 / The great dome
+1448,60.29167,05,05 / The great dome
+1449,60.33333,05,05 / The great dome
+1450,60.37500,05,05 / The great dome
+1451,60.41667,05,05 / The great dome
+1452,60.45833,05,05 / The great dome
+1453,60.50000,05,05 / The great dome
+1454,60.54167,05,05 / The great dome
+1455,60.58333,05,05 / The great dome
+1456,60.62500,05,05 / The great dome
+1457,60.66667,05,05 / The great dome
+1458,60.70833,05,05 / The great dome
+1459,60.75000,05,05 / The great dome
+1460,60.79167,05,05 / The great dome
+1461,60.83333,05,05 / The great dome
+1462,60.87500,05,05 / The great dome
+1463,60.91667,05,05 / The great dome
+1464,60.95833,05,05 / The great dome
+1465,61.00000,05,05 / The great dome
+1466,61.04167,05,05 / The great dome
+1467,61.08333,05,05 / The great dome
+1468,61.12500,05,05 / The great dome
+1469,61.16667,05,05 / The great dome
+1470,61.20833,05,05 / The great dome
+1471,61.25000,05,05 / The great dome
+1472,61.29167,05,05 / The great dome
+1473,61.33333,05,05 / The great dome
+1474,61.37500,05,05 / The great dome
+1475,61.41667,05,05 / The great dome
+1476,61.45833,05,05 / The great dome
+1477,61.50000,05,05 / The great dome
+1478,61.54167,05,05 / The great dome
+1479,61.58333,05,05 / The great dome
+1480,61.62500,05,05 / The great dome
+1481,61.66667,05,05 / The great dome
+1482,61.70833,05,05 / The great dome
+1483,61.75000,05,05 / The great dome
+1484,61.79167,05,05 / The great dome
+1485,61.83333,05,05 / The great dome
+1486,61.87500,05,05 / The great dome
+1487,61.91667,05,05 / The great dome
+1488,61.95833,05,05 / The great dome
+1489,62.00000,05,05 / The great dome
+1490,62.04167,05,05 / The great dome
+1491,62.08333,05,05 / The great dome
+1492,62.12500,05,05 / The great dome
+1493,62.16667,05,05 / The great dome
+1494,62.20833,05,05 / The great dome
+1495,62.25000,05,05 / The great dome
+1496,62.29167,05,05 / The great dome
+1497,62.33333,05,05 / The great dome
+1498,62.37500,05,05 / The great dome
+1499,62.41667,05,05 / The great dome
+1500,62.45833,05,05 / The great dome
+1501,62.50000,05,05 / The great dome
+1502,62.54167,05,05 / The great dome
+1503,62.58333,05,05 / The great dome
+1504,62.62500,05,05 / The great dome
+1505,62.66667,05,05 / The great dome
+1506,62.70833,05,05 / The great dome
+1507,62.75000,05,05 / The great dome
+1508,62.79167,05,05 / The great dome
+1509,62.83333,05,05 / The great dome
+1510,62.87500,05,05 / The great dome
+1511,62.91667,05,05 / The great dome
+1512,62.95833,05,05 / The great dome
+1513,63.00000,05,05 / The great dome
+1514,63.04167,05,05 / The great dome
+1515,63.08333,05,05 / The great dome
+1516,63.12500,05,05 / The great dome
+1517,63.16667,05,05 / The great dome
+1518,63.20833,05,05 / The great dome
+1519,63.25000,05,05 / The great dome
+1520,63.29167,05,05 / The great dome
+1521,63.33333,05,05 / The great dome
+1522,63.37500,05,05 / The great dome
+1523,63.41667,05,05 / The great dome
+1524,63.45833,05,05 / The great dome
+1525,63.50000,05,05 / The great dome
+1526,63.54167,05,05 / The great dome
+1527,63.58333,05,05 / The great dome
+1528,63.62500,05,05 / The great dome
+1529,63.66667,05,05 / The great dome
+1530,63.70833,05,05 / The great dome
+1531,63.75000,05,05 / The great dome
+1532,63.79167,05,05 / The great dome
+1533,63.83333,05,05 / The great dome
+1534,63.87500,05,05 / The great dome
+1535,63.91667,05,05 / The great dome
+1536,63.95833,05,05 / The great dome
+1537,64.00000,05,05 / The great dome
+1538,64.04167,05,05 / The great dome
+1539,64.08333,05,05 / The great dome
+1540,64.12500,05,05 / The great dome
+1541,64.16667,05,05 / The great dome
+1542,64.20833,05,05 / The great dome
+1543,64.25000,05,05 / The great dome
+1544,64.29167,05,05 / The great dome
+1545,64.33333,05,05 / The great dome
+1546,64.37500,05,05 / The great dome
+1547,64.41667,05,05 / The great dome
+1548,64.45833,05,05 / The great dome
+1549,64.50000,05,05 / The great dome
+1550,64.54167,05,05 / The great dome
+1551,64.58333,05,05 / The great dome
+1552,64.62500,05,05 / The great dome
+1553,64.66667,05,05 / The great dome
+1554,64.70833,05,05 / The great dome
+1555,64.75000,05,05 / The great dome
+1556,64.79167,05,05 / The great dome
+1557,64.83333,05,05 / The great dome
+1558,64.87500,05,05 / The great dome
+1559,64.91667,05,05 / The great dome
+1560,64.95833,05,05 / The great dome
+1561,65.00000,05,05 / The great dome
+1562,65.04167,05,05 / The great dome
+1563,65.08333,05,05 / The great dome
+1564,65.12500,05,05 / The great dome
+1565,65.16667,05,05 / The great dome
+1566,65.20833,05,05 / The great dome
+1567,65.25000,05,05 / The great dome
+1568,65.29167,05,05 / The great dome
+1569,65.33333,05,05 / The great dome
+1570,65.37500,05,05 / The great dome
+1571,65.41667,05,05 / The great dome
+1572,65.45833,05,05 / The great dome
+1573,65.50000,05,05 / The great dome
+1574,65.54167,05,05 / The great dome
+1575,65.58333,05,05 / The great dome
+1576,65.62500,05,05 / The great dome
+1577,65.66667,05,05 / The great dome
+1578,65.70833,05,05 / The great dome
+1579,65.75000,05,05 / The great dome
+1580,65.79167,05,05 / The great dome
+1581,65.83333,05,05 / The great dome
+1582,65.87500,05,05 / The great dome
+1583,65.91667,05,05 / The great dome
+1584,65.95833,05,05 / The great dome
+1585,66.00000,05,05 / The great dome
+1586,66.04167,05,05 / The great dome
+1587,66.08333,05,05 / The great dome
+1588,66.12500,05,05 / The great dome
+1589,66.16667,05,05 / The great dome
+1590,66.20833,05,05 / The great dome
+1591,66.25000,05,05 / The great dome
+1592,66.29167,05,05 / The great dome
+1593,66.33333,05,05 / The great dome
+1594,66.37500,05,05 / The great dome
+1595,66.41667,05,05 / The great dome
+1596,66.45833,05,05 / The great dome
+1597,66.50000,05,05 / The great dome
+1598,66.54167,05,05 / The great dome
+1599,66.58333,05,05 / The great dome
+1600,66.62500,05,05 / The great dome
+1601,66.66667,05,05 / The great dome
+1602,66.70833,05,05 / The great dome
+1603,66.75000,05,05 / The great dome
+1604,66.79167,05,05 / The great dome
+1605,66.83333,05,05 / The great dome
+1606,66.87500,05,05 / The great dome
+1607,66.91667,05,05 / The great dome
+1608,66.95833,05,05 / The great dome
+1609,67.00000,05,05 / The great dome
+1610,67.04167,05,05 / The great dome
+1611,67.08333,05,05 / The great dome
+1612,67.12500,05,05 / The great dome
+1613,67.16667,05,05 / The great dome
+1614,67.20833,05,05 / The great dome
+1615,67.25000,05,05 / The great dome
+1616,67.29167,05,05 / The great dome
+1617,67.33333,05,05 / The great dome
+1618,67.37500,05,05 / The great dome
+1619,67.41667,05,05 / The great dome
+1620,67.45833,05,05 / The great dome
+1621,67.50000,05,05 / The great dome
+1622,67.54167,05,05 / The great dome
+1623,67.58333,05,05 / The great dome
+1624,67.62500,05,05 / The great dome
+1625,67.66667,05,05 / The great dome
+1626,67.70833,05,05 / The great dome
+1627,67.75000,05,05 / The great dome
+1628,67.79167,05,05 / The great dome
+1629,67.83333,05,05 / The great dome
+1630,67.87500,05,05 / The great dome
+1631,67.91667,05,05 / The great dome
+1632,67.95833,05,05 / The great dome
+1633,68.00000,06,06 / Four minarets
+1634,68.04167,06,06 / Four minarets
+1635,68.08333,06,06 / Four minarets
+1636,68.12500,06,06 / Four minarets
+1637,68.16667,06,06 / Four minarets
+1638,68.20833,06,06 / Four minarets
+1639,68.25000,06,06 / Four minarets
+1640,68.29167,06,06 / Four minarets
+1641,68.33333,06,06 / Four minarets
+1642,68.37500,06,06 / Four minarets
+1643,68.41667,06,06 / Four minarets
+1644,68.45833,06,06 / Four minarets
+1645,68.50000,06,06 / Four minarets
+1646,68.54167,06,06 / Four minarets
+1647,68.58333,06,06 / Four minarets
+1648,68.62500,06,06 / Four minarets
+1649,68.66667,06,06 / Four minarets
+1650,68.70833,06,06 / Four minarets
+1651,68.75000,06,06 / Four minarets
+1652,68.79167,06,06 / Four minarets
+1653,68.83333,06,06 / Four minarets
+1654,68.87500,06,06 / Four minarets
+1655,68.91667,06,06 / Four minarets
+1656,68.95833,06,06 / Four minarets
+1657,69.00000,06,06 / Four minarets
+1658,69.04167,06,06 / Four minarets
+1659,69.08333,06,06 / Four minarets
+1660,69.12500,06,06 / Four minarets
+1661,69.16667,06,06 / Four minarets
+1662,69.20833,06,06 / Four minarets
+1663,69.25000,06,06 / Four minarets
+1664,69.29167,06,06 / Four minarets
+1665,69.33333,06,06 / Four minarets
+1666,69.37500,06,06 / Four minarets
+1667,69.41667,06,06 / Four minarets
+1668,69.45833,06,06 / Four minarets
+1669,69.50000,06,06 / Four minarets
+1670,69.54167,06,06 / Four minarets
+1671,69.58333,06,06 / Four minarets
+1672,69.62500,06,06 / Four minarets
+1673,69.66667,06,06 / Four minarets
+1674,69.70833,06,06 / Four minarets
+1675,69.75000,06,06 / Four minarets
+1676,69.79167,06,06 / Four minarets
+1677,69.83333,06,06 / Four minarets
+1678,69.87500,06,06 / Four minarets
+1679,69.91667,06,06 / Four minarets
+1680,69.95833,06,06 / Four minarets
+1681,70.00000,06,06 / Four minarets
+1682,70.04167,06,06 / Four minarets
+1683,70.08333,06,06 / Four minarets
+1684,70.12500,06,06 / Four minarets
+1685,70.16667,06,06 / Four minarets
+1686,70.20833,06,06 / Four minarets
+1687,70.25000,06,06 / Four minarets
+1688,70.29167,06,06 / Four minarets
+1689,70.33333,06,06 / Four minarets
+1690,70.37500,06,06 / Four minarets
+1691,70.41667,06,06 / Four minarets
+1692,70.45833,06,06 / Four minarets
+1693,70.50000,06,06 / Four minarets
+1694,70.54167,06,06 / Four minarets
+1695,70.58333,06,06 / Four minarets
+1696,70.62500,06,06 / Four minarets
+1697,70.66667,06,06 / Four minarets
+1698,70.70833,06,06 / Four minarets
+1699,70.75000,06,06 / Four minarets
+1700,70.79167,06,06 / Four minarets
+1701,70.83333,06,06 / Four minarets
+1702,70.87500,06,06 / Four minarets
+1703,70.91667,06,06 / Four minarets
+1704,70.95833,06,06 / Four minarets
+1705,71.00000,06,06 / Four minarets
+1706,71.04167,06,06 / Four minarets
+1707,71.08333,06,06 / Four minarets
+1708,71.12500,06,06 / Four minarets
+1709,71.16667,06,06 / Four minarets
+1710,71.20833,06,06 / Four minarets
+1711,71.25000,06,06 / Four minarets
+1712,71.29167,06,06 / Four minarets
+1713,71.33333,06,06 / Four minarets
+1714,71.37500,06,06 / Four minarets
+1715,71.41667,06,06 / Four minarets
+1716,71.45833,06,06 / Four minarets
+1717,71.50000,06,06 / Four minarets
+1718,71.54167,06,06 / Four minarets
+1719,71.58333,06,06 / Four minarets
+1720,71.62500,06,06 / Four minarets
+1721,71.66667,06,06 / Four minarets
+1722,71.70833,06,06 / Four minarets
+1723,71.75000,06,06 / Four minarets
+1724,71.79167,06,06 / Four minarets
+1725,71.83333,06,06 / Four minarets
+1726,71.87500,06,06 / Four minarets
+1727,71.91667,06,06 / Four minarets
+1728,71.95833,06,06 / Four minarets
+1729,72.00000,06,06 / Four minarets
+1730,72.04167,06,06 / Four minarets
+1731,72.08333,06,06 / Four minarets
+1732,72.12500,06,06 / Four minarets
+1733,72.16667,06,06 / Four minarets
+1734,72.20833,06,06 / Four minarets
+1735,72.25000,06,06 / Four minarets
+1736,72.29167,06,06 / Four minarets
+1737,72.33333,06,06 / Four minarets
+1738,72.37500,06,06 / Four minarets
+1739,72.41667,06,06 / Four minarets
+1740,72.45833,06,06 / Four minarets
+1741,72.50000,06,06 / Four minarets
+1742,72.54167,06,06 / Four minarets
+1743,72.58333,06,06 / Four minarets
+1744,72.62500,06,06 / Four minarets
+1745,72.66667,06,06 / Four minarets
+1746,72.70833,06,06 / Four minarets
+1747,72.75000,06,06 / Four minarets
+1748,72.79167,06,06 / Four minarets
+1749,72.83333,06,06 / Four minarets
+1750,72.87500,06,06 / Four minarets
+1751,72.91667,06,06 / Four minarets
+1752,72.95833,06,06 / Four minarets
+1753,73.00000,06,06 / Four minarets
+1754,73.04167,06,06 / Four minarets
+1755,73.08333,06,06 / Four minarets
+1756,73.12500,06,06 / Four minarets
+1757,73.16667,06,06 / Four minarets
+1758,73.20833,06,06 / Four minarets
+1759,73.25000,06,06 / Four minarets
+1760,73.29167,06,06 / Four minarets
+1761,73.33333,06,06 / Four minarets
+1762,73.37500,06,06 / Four minarets
+1763,73.41667,06,06 / Four minarets
+1764,73.45833,06,06 / Four minarets
+1765,73.50000,06,06 / Four minarets
+1766,73.54167,06,06 / Four minarets
+1767,73.58333,06,06 / Four minarets
+1768,73.62500,06,06 / Four minarets
+1769,73.66667,06,06 / Four minarets
+1770,73.70833,06,06 / Four minarets
+1771,73.75000,06,06 / Four minarets
+1772,73.79167,06,06 / Four minarets
+1773,73.83333,06,06 / Four minarets
+1774,73.87500,06,06 / Four minarets
+1775,73.91667,06,06 / Four minarets
+1776,73.95833,06,06 / Four minarets
+1777,74.00000,06,06 / Four minarets
+1778,74.04167,06,06 / Four minarets
+1779,74.08333,06,06 / Four minarets
+1780,74.12500,06,06 / Four minarets
+1781,74.16667,06,06 / Four minarets
+1782,74.20833,06,06 / Four minarets
+1783,74.25000,06,06 / Four minarets
+1784,74.29167,06,06 / Four minarets
+1785,74.33333,06,06 / Four minarets
+1786,74.37500,06,06 / Four minarets
+1787,74.41667,06,06 / Four minarets
+1788,74.45833,06,06 / Four minarets
+1789,74.50000,06,06 / Four minarets
+1790,74.54167,06,06 / Four minarets
+1791,74.58333,06,06 / Four minarets
+1792,74.62500,06,06 / Four minarets
+1793,74.66667,06,06 / Four minarets
+1794,74.70833,06,06 / Four minarets
+1795,74.75000,06,06 / Four minarets
+1796,74.79167,06,06 / Four minarets
+1797,74.83333,06,06 / Four minarets
+1798,74.87500,06,06 / Four minarets
+1799,74.91667,06,06 / Four minarets
+1800,74.95833,06,06 / Four minarets
+1801,75.00000,06,06 / Four minarets
+1802,75.04167,06,06 / Four minarets
+1803,75.08333,06,06 / Four minarets
+1804,75.12500,06,06 / Four minarets
+1805,75.16667,06,06 / Four minarets
+1806,75.20833,06,06 / Four minarets
+1807,75.25000,06,06 / Four minarets
+1808,75.29167,06,06 / Four minarets
+1809,75.33333,06,06 / Four minarets
+1810,75.37500,06,06 / Four minarets
+1811,75.41667,06,06 / Four minarets
+1812,75.45833,06,06 / Four minarets
+1813,75.50000,06,06 / Four minarets
+1814,75.54167,06,06 / Four minarets
+1815,75.58333,06,06 / Four minarets
+1816,75.62500,06,06 / Four minarets
+1817,75.66667,06,06 / Four minarets
+1818,75.70833,06,06 / Four minarets
+1819,75.75000,06,06 / Four minarets
+1820,75.79167,06,06 / Four minarets
+1821,75.83333,06,06 / Four minarets
+1822,75.87500,06,06 / Four minarets
+1823,75.91667,06,06 / Four minarets
+1824,75.95833,06,06 / Four minarets
+1825,76.00000,06,06 / Four minarets
+1826,76.04167,06,06 / Four minarets
+1827,76.08333,06,06 / Four minarets
+1828,76.12500,06,06 / Four minarets
+1829,76.16667,06,06 / Four minarets
+1830,76.20833,06,06 / Four minarets
+1831,76.25000,06,06 / Four minarets
+1832,76.29167,06,06 / Four minarets
+1833,76.33333,06,06 / Four minarets
+1834,76.37500,06,06 / Four minarets
+1835,76.41667,06,06 / Four minarets
+1836,76.45833,06,06 / Four minarets
+1837,76.50000,06,06 / Four minarets
+1838,76.54167,06,06 / Four minarets
+1839,76.58333,06,06 / Four minarets
+1840,76.62500,06,06 / Four minarets
+1841,76.66667,06,06 / Four minarets
+1842,76.70833,06,06 / Four minarets
+1843,76.75000,06,06 / Four minarets
+1844,76.79167,06,06 / Four minarets
+1845,76.83333,06,06 / Four minarets
+1846,76.87500,06,06 / Four minarets
+1847,76.91667,06,06 / Four minarets
+1848,76.95833,06,06 / Four minarets
+1849,77.00000,06,06 / Four minarets
+1850,77.04167,06,06 / Four minarets
+1851,77.08333,06,06 / Four minarets
+1852,77.12500,06,06 / Four minarets
+1853,77.16667,06,06 / Four minarets
+1854,77.20833,06,06 / Four minarets
+1855,77.25000,06,06 / Four minarets
+1856,77.29167,06,06 / Four minarets
+1857,77.33333,06,06 / Four minarets
+1858,77.37500,06,06 / Four minarets
+1859,77.41667,06,06 / Four minarets
+1860,77.45833,06,06 / Four minarets
+1861,77.50000,06,06 / Four minarets
+1862,77.54167,06,06 / Four minarets
+1863,77.58333,06,06 / Four minarets
+1864,77.62500,06,06 / Four minarets
+1865,77.66667,06,06 / Four minarets
+1866,77.70833,06,06 / Four minarets
+1867,77.75000,06,06 / Four minarets
+1868,77.79167,06,06 / Four minarets
+1869,77.83333,06,06 / Four minarets
+1870,77.87500,06,06 / Four minarets
+1871,77.91667,06,06 / Four minarets
+1872,77.95833,06,06 / Four minarets
+1873,78.00000,07,07 / Stone and ornament
+1874,78.04167,07,07 / Stone and ornament
+1875,78.08333,07,07 / Stone and ornament
+1876,78.12500,07,07 / Stone and ornament
+1877,78.16667,07,07 / Stone and ornament
+1878,78.20833,07,07 / Stone and ornament
+1879,78.25000,07,07 / Stone and ornament
+1880,78.29167,07,07 / Stone and ornament
+1881,78.33333,07,07 / Stone and ornament
+1882,78.37500,07,07 / Stone and ornament
+1883,78.41667,07,07 / Stone and ornament
+1884,78.45833,07,07 / Stone and ornament
+1885,78.50000,07,07 / Stone and ornament
+1886,78.54167,07,07 / Stone and ornament
+1887,78.58333,07,07 / Stone and ornament
+1888,78.62500,07,07 / Stone and ornament
+1889,78.66667,07,07 / Stone and ornament
+1890,78.70833,07,07 / Stone and ornament
+1891,78.75000,07,07 / Stone and ornament
+1892,78.79167,07,07 / Stone and ornament
+1893,78.83333,07,07 / Stone and ornament
+1894,78.87500,07,07 / Stone and ornament
+1895,78.91667,07,07 / Stone and ornament
+1896,78.95833,07,07 / Stone and ornament
+1897,79.00000,07,07 / Stone and ornament
+1898,79.04167,07,07 / Stone and ornament
+1899,79.08333,07,07 / Stone and ornament
+1900,79.12500,07,07 / Stone and ornament
+1901,79.16667,07,07 / Stone and ornament
+1902,79.20833,07,07 / Stone and ornament
+1903,79.25000,07,07 / Stone and ornament
+1904,79.29167,07,07 / Stone and ornament
+1905,79.33333,07,07 / Stone and ornament
+1906,79.37500,07,07 / Stone and ornament
+1907,79.41667,07,07 / Stone and ornament
+1908,79.45833,07,07 / Stone and ornament
+1909,79.50000,07,07 / Stone and ornament
+1910,79.54167,07,07 / Stone and ornament
+1911,79.58333,07,07 / Stone and ornament
+1912,79.62500,07,07 / Stone and ornament
+1913,79.66667,07,07 / Stone and ornament
+1914,79.70833,07,07 / Stone and ornament
+1915,79.75000,07,07 / Stone and ornament
+1916,79.79167,07,07 / Stone and ornament
+1917,79.83333,07,07 / Stone and ornament
+1918,79.87500,07,07 / Stone and ornament
+1919,79.91667,07,07 / Stone and ornament
+1920,79.95833,07,07 / Stone and ornament
+1921,80.00000,07,07 / Stone and ornament
+1922,80.04167,07,07 / Stone and ornament
+1923,80.08333,07,07 / Stone and ornament
+1924,80.12500,07,07 / Stone and ornament
+1925,80.16667,07,07 / Stone and ornament
+1926,80.20833,07,07 / Stone and ornament
+1927,80.25000,07,07 / Stone and ornament
+1928,80.29167,07,07 / Stone and ornament
+1929,80.33333,07,07 / Stone and ornament
+1930,80.37500,07,07 / Stone and ornament
+1931,80.41667,07,07 / Stone and ornament
+1932,80.45833,07,07 / Stone and ornament
+1933,80.50000,07,07 / Stone and ornament
+1934,80.54167,07,07 / Stone and ornament
+1935,80.58333,07,07 / Stone and ornament
+1936,80.62500,07,07 / Stone and ornament
+1937,80.66667,07,07 / Stone and ornament
+1938,80.70833,07,07 / Stone and ornament
+1939,80.75000,07,07 / Stone and ornament
+1940,80.79167,07,07 / Stone and ornament
+1941,80.83333,07,07 / Stone and ornament
+1942,80.87500,07,07 / Stone and ornament
+1943,80.91667,07,07 / Stone and ornament
+1944,80.95833,07,07 / Stone and ornament
+1945,81.00000,07,07 / Stone and ornament
+1946,81.04167,07,07 / Stone and ornament
+1947,81.08333,07,07 / Stone and ornament
+1948,81.12500,07,07 / Stone and ornament
+1949,81.16667,07,07 / Stone and ornament
+1950,81.20833,07,07 / Stone and ornament
+1951,81.25000,07,07 / Stone and ornament
+1952,81.29167,07,07 / Stone and ornament
+1953,81.33333,07,07 / Stone and ornament
+1954,81.37500,07,07 / Stone and ornament
+1955,81.41667,07,07 / Stone and ornament
+1956,81.45833,07,07 / Stone and ornament
+1957,81.50000,07,07 / Stone and ornament
+1958,81.54167,07,07 / Stone and ornament
+1959,81.58333,07,07 / Stone and ornament
+1960,81.62500,07,07 / Stone and ornament
+1961,81.66667,07,07 / Stone and ornament
+1962,81.70833,07,07 / Stone and ornament
+1963,81.75000,07,07 / Stone and ornament
+1964,81.79167,07,07 / Stone and ornament
+1965,81.83333,07,07 / Stone and ornament
+1966,81.87500,07,07 / Stone and ornament
+1967,81.91667,07,07 / Stone and ornament
+1968,81.95833,07,07 / Stone and ornament
+1969,82.00000,07,07 / Stone and ornament
+1970,82.04167,07,07 / Stone and ornament
+1971,82.08333,07,07 / Stone and ornament
+1972,82.12500,07,07 / Stone and ornament
+1973,82.16667,07,07 / Stone and ornament
+1974,82.20833,07,07 / Stone and ornament
+1975,82.25000,07,07 / Stone and ornament
+1976,82.29167,07,07 / Stone and ornament
+1977,82.33333,07,07 / Stone and ornament
+1978,82.37500,07,07 / Stone and ornament
+1979,82.41667,07,07 / Stone and ornament
+1980,82.45833,07,07 / Stone and ornament
+1981,82.50000,07,07 / Stone and ornament
+1982,82.54167,07,07 / Stone and ornament
+1983,82.58333,07,07 / Stone and ornament
+1984,82.62500,07,07 / Stone and ornament
+1985,82.66667,07,07 / Stone and ornament
+1986,82.70833,07,07 / Stone and ornament
+1987,82.75000,07,07 / Stone and ornament
+1988,82.79167,07,07 / Stone and ornament
+1989,82.83333,07,07 / Stone and ornament
+1990,82.87500,07,07 / Stone and ornament
+1991,82.91667,07,07 / Stone and ornament
+1992,82.95833,07,07 / Stone and ornament
+1993,83.00000,07,07 / Stone and ornament
+1994,83.04167,07,07 / Stone and ornament
+1995,83.08333,07,07 / Stone and ornament
+1996,83.12500,07,07 / Stone and ornament
+1997,83.16667,07,07 / Stone and ornament
+1998,83.20833,07,07 / Stone and ornament
+1999,83.25000,07,07 / Stone and ornament
+2000,83.29167,07,07 / Stone and ornament
+2001,83.33333,07,07 / Stone and ornament
+2002,83.37500,07,07 / Stone and ornament
+2003,83.41667,07,07 / Stone and ornament
+2004,83.45833,07,07 / Stone and ornament
+2005,83.50000,07,07 / Stone and ornament
+2006,83.54167,07,07 / Stone and ornament
+2007,83.58333,07,07 / Stone and ornament
+2008,83.62500,07,07 / Stone and ornament
+2009,83.66667,07,07 / Stone and ornament
+2010,83.70833,07,07 / Stone and ornament
+2011,83.75000,07,07 / Stone and ornament
+2012,83.79167,07,07 / Stone and ornament
+2013,83.83333,07,07 / Stone and ornament
+2014,83.87500,07,07 / Stone and ornament
+2015,83.91667,07,07 / Stone and ornament
+2016,83.95833,07,07 / Stone and ornament
+2017,84.00000,07,07 / Stone and ornament
+2018,84.04167,07,07 / Stone and ornament
+2019,84.08333,07,07 / Stone and ornament
+2020,84.12500,07,07 / Stone and ornament
+2021,84.16667,07,07 / Stone and ornament
+2022,84.20833,07,07 / Stone and ornament
+2023,84.25000,07,07 / Stone and ornament
+2024,84.29167,07,07 / Stone and ornament
+2025,84.33333,07,07 / Stone and ornament
+2026,84.37500,07,07 / Stone and ornament
+2027,84.41667,07,07 / Stone and ornament
+2028,84.45833,07,07 / Stone and ornament
+2029,84.50000,07,07 / Stone and ornament
+2030,84.54167,07,07 / Stone and ornament
+2031,84.58333,07,07 / Stone and ornament
+2032,84.62500,07,07 / Stone and ornament
+2033,84.66667,07,07 / Stone and ornament
+2034,84.70833,07,07 / Stone and ornament
+2035,84.75000,07,07 / Stone and ornament
+2036,84.79167,07,07 / Stone and ornament
+2037,84.83333,07,07 / Stone and ornament
+2038,84.87500,07,07 / Stone and ornament
+2039,84.91667,07,07 / Stone and ornament
+2040,84.95833,07,07 / Stone and ornament
+2041,85.00000,07,07 / Stone and ornament
+2042,85.04167,07,07 / Stone and ornament
+2043,85.08333,07,07 / Stone and ornament
+2044,85.12500,07,07 / Stone and ornament
+2045,85.16667,07,07 / Stone and ornament
+2046,85.20833,07,07 / Stone and ornament
+2047,85.25000,07,07 / Stone and ornament
+2048,85.29167,07,07 / Stone and ornament
+2049,85.33333,07,07 / Stone and ornament
+2050,85.37500,07,07 / Stone and ornament
+2051,85.41667,07,07 / Stone and ornament
+2052,85.45833,07,07 / Stone and ornament
+2053,85.50000,07,07 / Stone and ornament
+2054,85.54167,07,07 / Stone and ornament
+2055,85.58333,07,07 / Stone and ornament
+2056,85.62500,07,07 / Stone and ornament
+2057,85.66667,07,07 / Stone and ornament
+2058,85.70833,07,07 / Stone and ornament
+2059,85.75000,07,07 / Stone and ornament
+2060,85.79167,07,07 / Stone and ornament
+2061,85.83333,07,07 / Stone and ornament
+2062,85.87500,07,07 / Stone and ornament
+2063,85.91667,07,07 / Stone and ornament
+2064,85.95833,07,07 / Stone and ornament
+2065,86.00000,08,08 / Mosque and jawab
+2066,86.04167,08,08 / Mosque and jawab
+2067,86.08333,08,08 / Mosque and jawab
+2068,86.12500,08,08 / Mosque and jawab
+2069,86.16667,08,08 / Mosque and jawab
+2070,86.20833,08,08 / Mosque and jawab
+2071,86.25000,08,08 / Mosque and jawab
+2072,86.29167,08,08 / Mosque and jawab
+2073,86.33333,08,08 / Mosque and jawab
+2074,86.37500,08,08 / Mosque and jawab
+2075,86.41667,08,08 / Mosque and jawab
+2076,86.45833,08,08 / Mosque and jawab
+2077,86.50000,08,08 / Mosque and jawab
+2078,86.54167,08,08 / Mosque and jawab
+2079,86.58333,08,08 / Mosque and jawab
+2080,86.62500,08,08 / Mosque and jawab
+2081,86.66667,08,08 / Mosque and jawab
+2082,86.70833,08,08 / Mosque and jawab
+2083,86.75000,08,08 / Mosque and jawab
+2084,86.79167,08,08 / Mosque and jawab
+2085,86.83333,08,08 / Mosque and jawab
+2086,86.87500,08,08 / Mosque and jawab
+2087,86.91667,08,08 / Mosque and jawab
+2088,86.95833,08,08 / Mosque and jawab
+2089,87.00000,08,08 / Mosque and jawab
+2090,87.04167,08,08 / Mosque and jawab
+2091,87.08333,08,08 / Mosque and jawab
+2092,87.12500,08,08 / Mosque and jawab
+2093,87.16667,08,08 / Mosque and jawab
+2094,87.20833,08,08 / Mosque and jawab
+2095,87.25000,08,08 / Mosque and jawab
+2096,87.29167,08,08 / Mosque and jawab
+2097,87.33333,08,08 / Mosque and jawab
+2098,87.37500,08,08 / Mosque and jawab
+2099,87.41667,08,08 / Mosque and jawab
+2100,87.45833,08,08 / Mosque and jawab
+2101,87.50000,08,08 / Mosque and jawab
+2102,87.54167,08,08 / Mosque and jawab
+2103,87.58333,08,08 / Mosque and jawab
+2104,87.62500,08,08 / Mosque and jawab
+2105,87.66667,08,08 / Mosque and jawab
+2106,87.70833,08,08 / Mosque and jawab
+2107,87.75000,08,08 / Mosque and jawab
+2108,87.79167,08,08 / Mosque and jawab
+2109,87.83333,08,08 / Mosque and jawab
+2110,87.87500,08,08 / Mosque and jawab
+2111,87.91667,08,08 / Mosque and jawab
+2112,87.95833,08,08 / Mosque and jawab
+2113,88.00000,08,08 / Mosque and jawab
+2114,88.04167,08,08 / Mosque and jawab
+2115,88.08333,08,08 / Mosque and jawab
+2116,88.12500,08,08 / Mosque and jawab
+2117,88.16667,08,08 / Mosque and jawab
+2118,88.20833,08,08 / Mosque and jawab
+2119,88.25000,08,08 / Mosque and jawab
+2120,88.29167,08,08 / Mosque and jawab
+2121,88.33333,08,08 / Mosque and jawab
+2122,88.37500,08,08 / Mosque and jawab
+2123,88.41667,08,08 / Mosque and jawab
+2124,88.45833,08,08 / Mosque and jawab
+2125,88.50000,08,08 / Mosque and jawab
+2126,88.54167,08,08 / Mosque and jawab
+2127,88.58333,08,08 / Mosque and jawab
+2128,88.62500,08,08 / Mosque and jawab
+2129,88.66667,08,08 / Mosque and jawab
+2130,88.70833,08,08 / Mosque and jawab
+2131,88.75000,08,08 / Mosque and jawab
+2132,88.79167,08,08 / Mosque and jawab
+2133,88.83333,08,08 / Mosque and jawab
+2134,88.87500,08,08 / Mosque and jawab
+2135,88.91667,08,08 / Mosque and jawab
+2136,88.95833,08,08 / Mosque and jawab
+2137,89.00000,08,08 / Mosque and jawab
+2138,89.04167,08,08 / Mosque and jawab
+2139,89.08333,08,08 / Mosque and jawab
+2140,89.12500,08,08 / Mosque and jawab
+2141,89.16667,08,08 / Mosque and jawab
+2142,89.20833,08,08 / Mosque and jawab
+2143,89.25000,08,08 / Mosque and jawab
+2144,89.29167,08,08 / Mosque and jawab
+2145,89.33333,08,08 / Mosque and jawab
+2146,89.37500,08,08 / Mosque and jawab
+2147,89.41667,08,08 / Mosque and jawab
+2148,89.45833,08,08 / Mosque and jawab
+2149,89.50000,08,08 / Mosque and jawab
+2150,89.54167,08,08 / Mosque and jawab
+2151,89.58333,08,08 / Mosque and jawab
+2152,89.62500,08,08 / Mosque and jawab
+2153,89.66667,08,08 / Mosque and jawab
+2154,89.70833,08,08 / Mosque and jawab
+2155,89.75000,08,08 / Mosque and jawab
+2156,89.79167,08,08 / Mosque and jawab
+2157,89.83333,08,08 / Mosque and jawab
+2158,89.87500,08,08 / Mosque and jawab
+2159,89.91667,08,08 / Mosque and jawab
+2160,89.95833,08,08 / Mosque and jawab
+2161,90.00000,08,08 / Mosque and jawab
+2162,90.04167,08,08 / Mosque and jawab
+2163,90.08333,08,08 / Mosque and jawab
+2164,90.12500,08,08 / Mosque and jawab
+2165,90.16667,08,08 / Mosque and jawab
+2166,90.20833,08,08 / Mosque and jawab
+2167,90.25000,08,08 / Mosque and jawab
+2168,90.29167,08,08 / Mosque and jawab
+2169,90.33333,08,08 / Mosque and jawab
+2170,90.37500,08,08 / Mosque and jawab
+2171,90.41667,08,08 / Mosque and jawab
+2172,90.45833,08,08 / Mosque and jawab
+2173,90.50000,08,08 / Mosque and jawab
+2174,90.54167,08,08 / Mosque and jawab
+2175,90.58333,08,08 / Mosque and jawab
+2176,90.62500,08,08 / Mosque and jawab
+2177,90.66667,08,08 / Mosque and jawab
+2178,90.70833,08,08 / Mosque and jawab
+2179,90.75000,08,08 / Mosque and jawab
+2180,90.79167,08,08 / Mosque and jawab
+2181,90.83333,08,08 / Mosque and jawab
+2182,90.87500,08,08 / Mosque and jawab
+2183,90.91667,08,08 / Mosque and jawab
+2184,90.95833,08,08 / Mosque and jawab
+2185,91.00000,08,08 / Mosque and jawab
+2186,91.04167,08,08 / Mosque and jawab
+2187,91.08333,08,08 / Mosque and jawab
+2188,91.12500,08,08 / Mosque and jawab
+2189,91.16667,08,08 / Mosque and jawab
+2190,91.20833,08,08 / Mosque and jawab
+2191,91.25000,08,08 / Mosque and jawab
+2192,91.29167,08,08 / Mosque and jawab
+2193,91.33333,08,08 / Mosque and jawab
+2194,91.37500,08,08 / Mosque and jawab
+2195,91.41667,08,08 / Mosque and jawab
+2196,91.45833,08,08 / Mosque and jawab
+2197,91.50000,08,08 / Mosque and jawab
+2198,91.54167,08,08 / Mosque and jawab
+2199,91.58333,08,08 / Mosque and jawab
+2200,91.62500,08,08 / Mosque and jawab
+2201,91.66667,08,08 / Mosque and jawab
+2202,91.70833,08,08 / Mosque and jawab
+2203,91.75000,08,08 / Mosque and jawab
+2204,91.79167,08,08 / Mosque and jawab
+2205,91.83333,08,08 / Mosque and jawab
+2206,91.87500,08,08 / Mosque and jawab
+2207,91.91667,08,08 / Mosque and jawab
+2208,91.95833,08,08 / Mosque and jawab
+2209,92.00000,08,08 / Mosque and jawab
+2210,92.04167,08,08 / Mosque and jawab
+2211,92.08333,08,08 / Mosque and jawab
+2212,92.12500,08,08 / Mosque and jawab
+2213,92.16667,08,08 / Mosque and jawab
+2214,92.20833,08,08 / Mosque and jawab
+2215,92.25000,08,08 / Mosque and jawab
+2216,92.29167,08,08 / Mosque and jawab
+2217,92.33333,08,08 / Mosque and jawab
+2218,92.37500,08,08 / Mosque and jawab
+2219,92.41667,08,08 / Mosque and jawab
+2220,92.45833,08,08 / Mosque and jawab
+2221,92.50000,08,08 / Mosque and jawab
+2222,92.54167,08,08 / Mosque and jawab
+2223,92.58333,08,08 / Mosque and jawab
+2224,92.62500,08,08 / Mosque and jawab
+2225,92.66667,08,08 / Mosque and jawab
+2226,92.70833,08,08 / Mosque and jawab
+2227,92.75000,08,08 / Mosque and jawab
+2228,92.79167,08,08 / Mosque and jawab
+2229,92.83333,08,08 / Mosque and jawab
+2230,92.87500,08,08 / Mosque and jawab
+2231,92.91667,08,08 / Mosque and jawab
+2232,92.95833,08,08 / Mosque and jawab
+2233,93.00000,08,08 / Mosque and jawab
+2234,93.04167,08,08 / Mosque and jawab
+2235,93.08333,08,08 / Mosque and jawab
+2236,93.12500,08,08 / Mosque and jawab
+2237,93.16667,08,08 / Mosque and jawab
+2238,93.20833,08,08 / Mosque and jawab
+2239,93.25000,08,08 / Mosque and jawab
+2240,93.29167,08,08 / Mosque and jawab
+2241,93.33333,08,08 / Mosque and jawab
+2242,93.37500,08,08 / Mosque and jawab
+2243,93.41667,08,08 / Mosque and jawab
+2244,93.45833,08,08 / Mosque and jawab
+2245,93.50000,08,08 / Mosque and jawab
+2246,93.54167,08,08 / Mosque and jawab
+2247,93.58333,08,08 / Mosque and jawab
+2248,93.62500,08,08 / Mosque and jawab
+2249,93.66667,08,08 / Mosque and jawab
+2250,93.70833,08,08 / Mosque and jawab
+2251,93.75000,08,08 / Mosque and jawab
+2252,93.79167,08,08 / Mosque and jawab
+2253,93.83333,08,08 / Mosque and jawab
+2254,93.87500,08,08 / Mosque and jawab
+2255,93.91667,08,08 / Mosque and jawab
+2256,93.95833,08,08 / Mosque and jawab
+2257,94.00000,08,08 / Mosque and jawab
+2258,94.04167,08,08 / Mosque and jawab
+2259,94.08333,08,08 / Mosque and jawab
+2260,94.12500,08,08 / Mosque and jawab
+2261,94.16667,08,08 / Mosque and jawab
+2262,94.20833,08,08 / Mosque and jawab
+2263,94.25000,08,08 / Mosque and jawab
+2264,94.29167,08,08 / Mosque and jawab
+2265,94.33333,08,08 / Mosque and jawab
+2266,94.37500,08,08 / Mosque and jawab
+2267,94.41667,08,08 / Mosque and jawab
+2268,94.45833,08,08 / Mosque and jawab
+2269,94.50000,08,08 / Mosque and jawab
+2270,94.54167,08,08 / Mosque and jawab
+2271,94.58333,08,08 / Mosque and jawab
+2272,94.62500,08,08 / Mosque and jawab
+2273,94.66667,08,08 / Mosque and jawab
+2274,94.70833,08,08 / Mosque and jawab
+2275,94.75000,08,08 / Mosque and jawab
+2276,94.79167,08,08 / Mosque and jawab
+2277,94.83333,08,08 / Mosque and jawab
+2278,94.87500,08,08 / Mosque and jawab
+2279,94.91667,08,08 / Mosque and jawab
+2280,94.95833,08,08 / Mosque and jawab
+2281,95.00000,09,09 / A garden of four quarters
+2282,95.04167,09,09 / A garden of four quarters
+2283,95.08333,09,09 / A garden of four quarters
+2284,95.12500,09,09 / A garden of four quarters
+2285,95.16667,09,09 / A garden of four quarters
+2286,95.20833,09,09 / A garden of four quarters
+2287,95.25000,09,09 / A garden of four quarters
+2288,95.29167,09,09 / A garden of four quarters
+2289,95.33333,09,09 / A garden of four quarters
+2290,95.37500,09,09 / A garden of four quarters
+2291,95.41667,09,09 / A garden of four quarters
+2292,95.45833,09,09 / A garden of four quarters
+2293,95.50000,09,09 / A garden of four quarters
+2294,95.54167,09,09 / A garden of four quarters
+2295,95.58333,09,09 / A garden of four quarters
+2296,95.62500,09,09 / A garden of four quarters
+2297,95.66667,09,09 / A garden of four quarters
+2298,95.70833,09,09 / A garden of four quarters
+2299,95.75000,09,09 / A garden of four quarters
+2300,95.79167,09,09 / A garden of four quarters
+2301,95.83333,09,09 / A garden of four quarters
+2302,95.87500,09,09 / A garden of four quarters
+2303,95.91667,09,09 / A garden of four quarters
+2304,95.95833,09,09 / A garden of four quarters
+2305,96.00000,09,09 / A garden of four quarters
+2306,96.04167,09,09 / A garden of four quarters
+2307,96.08333,09,09 / A garden of four quarters
+2308,96.12500,09,09 / A garden of four quarters
+2309,96.16667,09,09 / A garden of four quarters
+2310,96.20833,09,09 / A garden of four quarters
+2311,96.25000,09,09 / A garden of four quarters
+2312,96.29167,09,09 / A garden of four quarters
+2313,96.33333,09,09 / A garden of four quarters
+2314,96.37500,09,09 / A garden of four quarters
+2315,96.41667,09,09 / A garden of four quarters
+2316,96.45833,09,09 / A garden of four quarters
+2317,96.50000,09,09 / A garden of four quarters
+2318,96.54167,09,09 / A garden of four quarters
+2319,96.58333,09,09 / A garden of four quarters
+2320,96.62500,09,09 / A garden of four quarters
+2321,96.66667,09,09 / A garden of four quarters
+2322,96.70833,09,09 / A garden of four quarters
+2323,96.75000,09,09 / A garden of four quarters
+2324,96.79167,09,09 / A garden of four quarters
+2325,96.83333,09,09 / A garden of four quarters
+2326,96.87500,09,09 / A garden of four quarters
+2327,96.91667,09,09 / A garden of four quarters
+2328,96.95833,09,09 / A garden of four quarters
+2329,97.00000,09,09 / A garden of four quarters
+2330,97.04167,09,09 / A garden of four quarters
+2331,97.08333,09,09 / A garden of four quarters
+2332,97.12500,09,09 / A garden of four quarters
+2333,97.16667,09,09 / A garden of four quarters
+2334,97.20833,09,09 / A garden of four quarters
+2335,97.25000,09,09 / A garden of four quarters
+2336,97.29167,09,09 / A garden of four quarters
+2337,97.33333,09,09 / A garden of four quarters
+2338,97.37500,09,09 / A garden of four quarters
+2339,97.41667,09,09 / A garden of four quarters
+2340,97.45833,09,09 / A garden of four quarters
+2341,97.50000,09,09 / A garden of four quarters
+2342,97.54167,09,09 / A garden of four quarters
+2343,97.58333,09,09 / A garden of four quarters
+2344,97.62500,09,09 / A garden of four quarters
+2345,97.66667,09,09 / A garden of four quarters
+2346,97.70833,09,09 / A garden of four quarters
+2347,97.75000,09,09 / A garden of four quarters
+2348,97.79167,09,09 / A garden of four quarters
+2349,97.83333,09,09 / A garden of four quarters
+2350,97.87500,09,09 / A garden of four quarters
+2351,97.91667,09,09 / A garden of four quarters
+2352,97.95833,09,09 / A garden of four quarters
+2353,98.00000,09,09 / A garden of four quarters
+2354,98.04167,09,09 / A garden of four quarters
+2355,98.08333,09,09 / A garden of four quarters
+2356,98.12500,09,09 / A garden of four quarters
+2357,98.16667,09,09 / A garden of four quarters
+2358,98.20833,09,09 / A garden of four quarters
+2359,98.25000,09,09 / A garden of four quarters
+2360,98.29167,09,09 / A garden of four quarters
+2361,98.33333,09,09 / A garden of four quarters
+2362,98.37500,09,09 / A garden of four quarters
+2363,98.41667,09,09 / A garden of four quarters
+2364,98.45833,09,09 / A garden of four quarters
+2365,98.50000,09,09 / A garden of four quarters
+2366,98.54167,09,09 / A garden of four quarters
+2367,98.58333,09,09 / A garden of four quarters
+2368,98.62500,09,09 / A garden of four quarters
+2369,98.66667,09,09 / A garden of four quarters
+2370,98.70833,09,09 / A garden of four quarters
+2371,98.75000,09,09 / A garden of four quarters
+2372,98.79167,09,09 / A garden of four quarters
+2373,98.83333,09,09 / A garden of four quarters
+2374,98.87500,09,09 / A garden of four quarters
+2375,98.91667,09,09 / A garden of four quarters
+2376,98.95833,09,09 / A garden of four quarters
+2377,99.00000,09,09 / A garden of four quarters
+2378,99.04167,09,09 / A garden of four quarters
+2379,99.08333,09,09 / A garden of four quarters
+2380,99.12500,09,09 / A garden of four quarters
+2381,99.16667,09,09 / A garden of four quarters
+2382,99.20833,09,09 / A garden of four quarters
+2383,99.25000,09,09 / A garden of four quarters
+2384,99.29167,09,09 / A garden of four quarters
+2385,99.33333,09,09 / A garden of four quarters
+2386,99.37500,09,09 / A garden of four quarters
+2387,99.41667,09,09 / A garden of four quarters
+2388,99.45833,09,09 / A garden of four quarters
+2389,99.50000,09,09 / A garden of four quarters
+2390,99.54167,09,09 / A garden of four quarters
+2391,99.58333,09,09 / A garden of four quarters
+2392,99.62500,09,09 / A garden of four quarters
+2393,99.66667,09,09 / A garden of four quarters
+2394,99.70833,09,09 / A garden of four quarters
+2395,99.75000,09,09 / A garden of four quarters
+2396,99.79167,09,09 / A garden of four quarters
+2397,99.83333,09,09 / A garden of four quarters
+2398,99.87500,09,09 / A garden of four quarters
+2399,99.91667,09,09 / A garden of four quarters
+2400,99.95833,09,09 / A garden of four quarters
+2401,100.00000,09,09 / A garden of four quarters
+2402,100.04167,09,09 / A garden of four quarters
+2403,100.08333,09,09 / A garden of four quarters
+2404,100.12500,09,09 / A garden of four quarters
+2405,100.16667,09,09 / A garden of four quarters
+2406,100.20833,09,09 / A garden of four quarters
+2407,100.25000,09,09 / A garden of four quarters
+2408,100.29167,09,09 / A garden of four quarters
+2409,100.33333,09,09 / A garden of four quarters
+2410,100.37500,09,09 / A garden of four quarters
+2411,100.41667,09,09 / A garden of four quarters
+2412,100.45833,09,09 / A garden of four quarters
+2413,100.50000,09,09 / A garden of four quarters
+2414,100.54167,09,09 / A garden of four quarters
+2415,100.58333,09,09 / A garden of four quarters
+2416,100.62500,09,09 / A garden of four quarters
+2417,100.66667,09,09 / A garden of four quarters
+2418,100.70833,09,09 / A garden of four quarters
+2419,100.75000,09,09 / A garden of four quarters
+2420,100.79167,09,09 / A garden of four quarters
+2421,100.83333,09,09 / A garden of four quarters
+2422,100.87500,09,09 / A garden of four quarters
+2423,100.91667,09,09 / A garden of four quarters
+2424,100.95833,09,09 / A garden of four quarters
+2425,101.00000,09,09 / A garden of four quarters
+2426,101.04167,09,09 / A garden of four quarters
+2427,101.08333,09,09 / A garden of four quarters
+2428,101.12500,09,09 / A garden of four quarters
+2429,101.16667,09,09 / A garden of four quarters
+2430,101.20833,09,09 / A garden of four quarters
+2431,101.25000,09,09 / A garden of four quarters
+2432,101.29167,09,09 / A garden of four quarters
+2433,101.33333,09,09 / A garden of four quarters
+2434,101.37500,09,09 / A garden of four quarters
+2435,101.41667,09,09 / A garden of four quarters
+2436,101.45833,09,09 / A garden of four quarters
+2437,101.50000,09,09 / A garden of four quarters
+2438,101.54167,09,09 / A garden of four quarters
+2439,101.58333,09,09 / A garden of four quarters
+2440,101.62500,09,09 / A garden of four quarters
+2441,101.66667,09,09 / A garden of four quarters
+2442,101.70833,09,09 / A garden of four quarters
+2443,101.75000,09,09 / A garden of four quarters
+2444,101.79167,09,09 / A garden of four quarters
+2445,101.83333,09,09 / A garden of four quarters
+2446,101.87500,09,09 / A garden of four quarters
+2447,101.91667,09,09 / A garden of four quarters
+2448,101.95833,09,09 / A garden of four quarters
+2449,102.00000,09,09 / A garden of four quarters
+2450,102.04167,09,09 / A garden of four quarters
+2451,102.08333,09,09 / A garden of four quarters
+2452,102.12500,09,09 / A garden of four quarters
+2453,102.16667,09,09 / A garden of four quarters
+2454,102.20833,09,09 / A garden of four quarters
+2455,102.25000,09,09 / A garden of four quarters
+2456,102.29167,09,09 / A garden of four quarters
+2457,102.33333,09,09 / A garden of four quarters
+2458,102.37500,09,09 / A garden of four quarters
+2459,102.41667,09,09 / A garden of four quarters
+2460,102.45833,09,09 / A garden of four quarters
+2461,102.50000,09,09 / A garden of four quarters
+2462,102.54167,09,09 / A garden of four quarters
+2463,102.58333,09,09 / A garden of four quarters
+2464,102.62500,09,09 / A garden of four quarters
+2465,102.66667,09,09 / A garden of four quarters
+2466,102.70833,09,09 / A garden of four quarters
+2467,102.75000,09,09 / A garden of four quarters
+2468,102.79167,09,09 / A garden of four quarters
+2469,102.83333,09,09 / A garden of four quarters
+2470,102.87500,09,09 / A garden of four quarters
+2471,102.91667,09,09 / A garden of four quarters
+2472,102.95833,09,09 / A garden of four quarters
+2473,103.00000,09,09 / A garden of four quarters
+2474,103.04167,09,09 / A garden of four quarters
+2475,103.08333,09,09 / A garden of four quarters
+2476,103.12500,09,09 / A garden of four quarters
+2477,103.16667,09,09 / A garden of four quarters
+2478,103.20833,09,09 / A garden of four quarters
+2479,103.25000,09,09 / A garden of four quarters
+2480,103.29167,09,09 / A garden of four quarters
+2481,103.33333,09,09 / A garden of four quarters
+2482,103.37500,09,09 / A garden of four quarters
+2483,103.41667,09,09 / A garden of four quarters
+2484,103.45833,09,09 / A garden of four quarters
+2485,103.50000,09,09 / A garden of four quarters
+2486,103.54167,09,09 / A garden of four quarters
+2487,103.58333,09,09 / A garden of four quarters
+2488,103.62500,09,09 / A garden of four quarters
+2489,103.66667,09,09 / A garden of four quarters
+2490,103.70833,09,09 / A garden of four quarters
+2491,103.75000,09,09 / A garden of four quarters
+2492,103.79167,09,09 / A garden of four quarters
+2493,103.83333,09,09 / A garden of four quarters
+2494,103.87500,09,09 / A garden of four quarters
+2495,103.91667,09,09 / A garden of four quarters
+2496,103.95833,09,09 / A garden of four quarters
+2497,104.00000,10,10 / The completed complex
+2498,104.04167,10,10 / The completed complex
+2499,104.08333,10,10 / The completed complex
+2500,104.12500,10,10 / The completed complex
+2501,104.16667,10,10 / The completed complex
+2502,104.20833,10,10 / The completed complex
+2503,104.25000,10,10 / The completed complex
+2504,104.29167,10,10 / The completed complex
+2505,104.33333,10,10 / The completed complex
+2506,104.37500,10,10 / The completed complex
+2507,104.41667,10,10 / The completed complex
+2508,104.45833,10,10 / The completed complex
+2509,104.50000,10,10 / The completed complex
+2510,104.54167,10,10 / The completed complex
+2511,104.58333,10,10 / The completed complex
+2512,104.62500,10,10 / The completed complex
+2513,104.66667,10,10 / The completed complex
+2514,104.70833,10,10 / The completed complex
+2515,104.75000,10,10 / The completed complex
+2516,104.79167,10,10 / The completed complex
+2517,104.83333,10,10 / The completed complex
+2518,104.87500,10,10 / The completed complex
+2519,104.91667,10,10 / The completed complex
+2520,104.95833,10,10 / The completed complex
+2521,105.00000,10,10 / The completed complex
+2522,105.04167,10,10 / The completed complex
+2523,105.08333,10,10 / The completed complex
+2524,105.12500,10,10 / The completed complex
+2525,105.16667,10,10 / The completed complex
+2526,105.20833,10,10 / The completed complex
+2527,105.25000,10,10 / The completed complex
+2528,105.29167,10,10 / The completed complex
+2529,105.33333,10,10 / The completed complex
+2530,105.37500,10,10 / The completed complex
+2531,105.41667,10,10 / The completed complex
+2532,105.45833,10,10 / The completed complex
+2533,105.50000,10,10 / The completed complex
+2534,105.54167,10,10 / The completed complex
+2535,105.58333,10,10 / The completed complex
+2536,105.62500,10,10 / The completed complex
+2537,105.66667,10,10 / The completed complex
+2538,105.70833,10,10 / The completed complex
+2539,105.75000,10,10 / The completed complex
+2540,105.79167,10,10 / The completed complex
+2541,105.83333,10,10 / The completed complex
+2542,105.87500,10,10 / The completed complex
+2543,105.91667,10,10 / The completed complex
+2544,105.95833,10,10 / The completed complex
+2545,106.00000,10,10 / The completed complex
+2546,106.04167,10,10 / The completed complex
+2547,106.08333,10,10 / The completed complex
+2548,106.12500,10,10 / The completed complex
+2549,106.16667,10,10 / The completed complex
+2550,106.20833,10,10 / The completed complex
+2551,106.25000,10,10 / The completed complex
+2552,106.29167,10,10 / The completed complex
+2553,106.33333,10,10 / The completed complex
+2554,106.37500,10,10 / The completed complex
+2555,106.41667,10,10 / The completed complex
+2556,106.45833,10,10 / The completed complex
+2557,106.50000,10,10 / The completed complex
+2558,106.54167,10,10 / The completed complex
+2559,106.58333,10,10 / The completed complex
+2560,106.62500,10,10 / The completed complex
+2561,106.66667,10,10 / The completed complex
+2562,106.70833,10,10 / The completed complex
+2563,106.75000,10,10 / The completed complex
+2564,106.79167,10,10 / The completed complex
+2565,106.83333,10,10 / The completed complex
+2566,106.87500,10,10 / The completed complex
+2567,106.91667,10,10 / The completed complex
+2568,106.95833,10,10 / The completed complex
+2569,107.00000,10,10 / The completed complex
+2570,107.04167,10,10 / The completed complex
+2571,107.08333,10,10 / The completed complex
+2572,107.12500,10,10 / The completed complex
+2573,107.16667,10,10 / The completed complex
+2574,107.20833,10,10 / The completed complex
+2575,107.25000,10,10 / The completed complex
+2576,107.29167,10,10 / The completed complex
+2577,107.33333,10,10 / The completed complex
+2578,107.37500,10,10 / The completed complex
+2579,107.41667,10,10 / The completed complex
+2580,107.45833,10,10 / The completed complex
+2581,107.50000,10,10 / The completed complex
+2582,107.54167,10,10 / The completed complex
+2583,107.58333,10,10 / The completed complex
+2584,107.62500,10,10 / The completed complex
+2585,107.66667,10,10 / The completed complex
+2586,107.70833,10,10 / The completed complex
+2587,107.75000,10,10 / The completed complex
+2588,107.79167,10,10 / The completed complex
+2589,107.83333,10,10 / The completed complex
+2590,107.87500,10,10 / The completed complex
+2591,107.91667,10,10 / The completed complex
+2592,107.95833,10,10 / The completed complex
+2593,108.00000,10,10 / The completed complex
+2594,108.04167,10,10 / The completed complex
+2595,108.08333,10,10 / The completed complex
+2596,108.12500,10,10 / The completed complex
+2597,108.16667,10,10 / The completed complex
+2598,108.20833,10,10 / The completed complex
+2599,108.25000,10,10 / The completed complex
+2600,108.29167,10,10 / The completed complex
+2601,108.33333,10,10 / The completed complex
+2602,108.37500,10,10 / The completed complex
+2603,108.41667,10,10 / The completed complex
+2604,108.45833,10,10 / The completed complex
+2605,108.50000,10,10 / The completed complex
+2606,108.54167,10,10 / The completed complex
+2607,108.58333,10,10 / The completed complex
+2608,108.62500,10,10 / The completed complex
+2609,108.66667,10,10 / The completed complex
+2610,108.70833,10,10 / The completed complex
+2611,108.75000,10,10 / The completed complex
+2612,108.79167,10,10 / The completed complex
+2613,108.83333,10,10 / The completed complex
+2614,108.87500,10,10 / The completed complex
+2615,108.91667,10,10 / The completed complex
+2616,108.95833,10,10 / The completed complex
+2617,109.00000,10,10 / The completed complex
+2618,109.04167,10,10 / The completed complex
+2619,109.08333,10,10 / The completed complex
+2620,109.12500,10,10 / The completed complex
+2621,109.16667,10,10 / The completed complex
+2622,109.20833,10,10 / The completed complex
+2623,109.25000,10,10 / The completed complex
+2624,109.29167,10,10 / The completed complex
+2625,109.33333,10,10 / The completed complex
+2626,109.37500,10,10 / The completed complex
+2627,109.41667,10,10 / The completed complex
+2628,109.45833,10,10 / The completed complex
+2629,109.50000,10,10 / The completed complex
+2630,109.54167,10,10 / The completed complex
+2631,109.58333,10,10 / The completed complex
+2632,109.62500,10,10 / The completed complex
+2633,109.66667,10,10 / The completed complex
+2634,109.70833,10,10 / The completed complex
+2635,109.75000,10,10 / The completed complex
+2636,109.79167,10,10 / The completed complex
+2637,109.83333,10,10 / The completed complex
+2638,109.87500,10,10 / The completed complex
+2639,109.91667,10,10 / The completed complex
+2640,109.95833,10,10 / The completed complex
+2641,110.00000,10,10 / The completed complex
+2642,110.04167,10,10 / The completed complex
+2643,110.08333,10,10 / The completed complex
+2644,110.12500,10,10 / The completed complex
+2645,110.16667,10,10 / The completed complex
+2646,110.20833,10,10 / The completed complex
+2647,110.25000,10,10 / The completed complex
+2648,110.29167,10,10 / The completed complex
+2649,110.33333,10,10 / The completed complex
+2650,110.37500,10,10 / The completed complex
+2651,110.41667,10,10 / The completed complex
+2652,110.45833,10,10 / The completed complex
+2653,110.50000,10,10 / The completed complex
+2654,110.54167,10,10 / The completed complex
+2655,110.58333,10,10 / The completed complex
+2656,110.62500,10,10 / The completed complex
+2657,110.66667,10,10 / The completed complex
+2658,110.70833,10,10 / The completed complex
+2659,110.75000,10,10 / The completed complex
+2660,110.79167,10,10 / The completed complex
+2661,110.83333,10,10 / The completed complex
+2662,110.87500,10,10 / The completed complex
+2663,110.91667,10,10 / The completed complex
+2664,110.95833,10,10 / The completed complex
+2665,111.00000,10,10 / The completed complex
+2666,111.04167,10,10 / The completed complex
+2667,111.08333,10,10 / The completed complex
+2668,111.12500,10,10 / The completed complex
+2669,111.16667,10,10 / The completed complex
+2670,111.20833,10,10 / The completed complex
+2671,111.25000,10,10 / The completed complex
+2672,111.29167,10,10 / The completed complex
+2673,111.33333,10,10 / The completed complex
+2674,111.37500,10,10 / The completed complex
+2675,111.41667,10,10 / The completed complex
+2676,111.45833,10,10 / The completed complex
+2677,111.50000,10,10 / The completed complex
+2678,111.54167,10,10 / The completed complex
+2679,111.58333,10,10 / The completed complex
+2680,111.62500,10,10 / The completed complex
+2681,111.66667,10,10 / The completed complex
+2682,111.70833,10,10 / The completed complex
+2683,111.75000,10,10 / The completed complex
+2684,111.79167,10,10 / The completed complex
+2685,111.83333,10,10 / The completed complex
+2686,111.87500,10,10 / The completed complex
+2687,111.91667,10,10 / The completed complex
+2688,111.95833,10,10 / The completed complex
+2689,112.00000,10,10 / The completed complex
+2690,112.04167,10,10 / The completed complex
+2691,112.08333,10,10 / The completed complex
+2692,112.12500,10,10 / The completed complex
+2693,112.16667,10,10 / The completed complex
+2694,112.20833,10,10 / The completed complex
+2695,112.25000,10,10 / The completed complex
+2696,112.29167,10,10 / The completed complex
+2697,112.33333,10,10 / The completed complex
+2698,112.37500,10,10 / The completed complex
+2699,112.41667,10,10 / The completed complex
+2700,112.45833,10,10 / The completed complex
+2701,112.50000,10,10 / The completed complex
+2702,112.54167,10,10 / The completed complex
+2703,112.58333,10,10 / The completed complex
+2704,112.62500,10,10 / The completed complex
+2705,112.66667,10,10 / The completed complex
+2706,112.70833,10,10 / The completed complex
+2707,112.75000,10,10 / The completed complex
+2708,112.79167,10,10 / The completed complex
+2709,112.83333,10,10 / The completed complex
+2710,112.87500,10,10 / The completed complex
+2711,112.91667,10,10 / The completed complex
+2712,112.95833,10,10 / The completed complex
+2713,113.00000,11,11 / Along the Yamuna
+2714,113.04167,11,11 / Along the Yamuna
+2715,113.08333,11,11 / Along the Yamuna
+2716,113.12500,11,11 / Along the Yamuna
+2717,113.16667,11,11 / Along the Yamuna
+2718,113.20833,11,11 / Along the Yamuna
+2719,113.25000,11,11 / Along the Yamuna
+2720,113.29167,11,11 / Along the Yamuna
+2721,113.33333,11,11 / Along the Yamuna
+2722,113.37500,11,11 / Along the Yamuna
+2723,113.41667,11,11 / Along the Yamuna
+2724,113.45833,11,11 / Along the Yamuna
+2725,113.50000,11,11 / Along the Yamuna
+2726,113.54167,11,11 / Along the Yamuna
+2727,113.58333,11,11 / Along the Yamuna
+2728,113.62500,11,11 / Along the Yamuna
+2729,113.66667,11,11 / Along the Yamuna
+2730,113.70833,11,11 / Along the Yamuna
+2731,113.75000,11,11 / Along the Yamuna
+2732,113.79167,11,11 / Along the Yamuna
+2733,113.83333,11,11 / Along the Yamuna
+2734,113.87500,11,11 / Along the Yamuna
+2735,113.91667,11,11 / Along the Yamuna
+2736,113.95833,11,11 / Along the Yamuna
+2737,114.00000,11,11 / Along the Yamuna
+2738,114.04167,11,11 / Along the Yamuna
+2739,114.08333,11,11 / Along the Yamuna
+2740,114.12500,11,11 / Along the Yamuna
+2741,114.16667,11,11 / Along the Yamuna
+2742,114.20833,11,11 / Along the Yamuna
+2743,114.25000,11,11 / Along the Yamuna
+2744,114.29167,11,11 / Along the Yamuna
+2745,114.33333,11,11 / Along the Yamuna
+2746,114.37500,11,11 / Along the Yamuna
+2747,114.41667,11,11 / Along the Yamuna
+2748,114.45833,11,11 / Along the Yamuna
+2749,114.50000,11,11 / Along the Yamuna
+2750,114.54167,11,11 / Along the Yamuna
+2751,114.58333,11,11 / Along the Yamuna
+2752,114.62500,11,11 / Along the Yamuna
+2753,114.66667,11,11 / Along the Yamuna
+2754,114.70833,11,11 / Along the Yamuna
+2755,114.75000,11,11 / Along the Yamuna
+2756,114.79167,11,11 / Along the Yamuna
+2757,114.83333,11,11 / Along the Yamuna
+2758,114.87500,11,11 / Along the Yamuna
+2759,114.91667,11,11 / Along the Yamuna
+2760,114.95833,11,11 / Along the Yamuna
+2761,115.00000,11,11 / Along the Yamuna
+2762,115.04167,11,11 / Along the Yamuna
+2763,115.08333,11,11 / Along the Yamuna
+2764,115.12500,11,11 / Along the Yamuna
+2765,115.16667,11,11 / Along the Yamuna
+2766,115.20833,11,11 / Along the Yamuna
+2767,115.25000,11,11 / Along the Yamuna
+2768,115.29167,11,11 / Along the Yamuna
+2769,115.33333,11,11 / Along the Yamuna
+2770,115.37500,11,11 / Along the Yamuna
+2771,115.41667,11,11 / Along the Yamuna
+2772,115.45833,11,11 / Along the Yamuna
+2773,115.50000,11,11 / Along the Yamuna
+2774,115.54167,11,11 / Along the Yamuna
+2775,115.58333,11,11 / Along the Yamuna
+2776,115.62500,11,11 / Along the Yamuna
+2777,115.66667,11,11 / Along the Yamuna
+2778,115.70833,11,11 / Along the Yamuna
+2779,115.75000,11,11 / Along the Yamuna
+2780,115.79167,11,11 / Along the Yamuna
+2781,115.83333,11,11 / Along the Yamuna
+2782,115.87500,11,11 / Along the Yamuna
+2783,115.91667,11,11 / Along the Yamuna
+2784,115.95833,11,11 / Along the Yamuna
+2785,116.00000,11,11 / Along the Yamuna
+2786,116.04167,11,11 / Along the Yamuna
+2787,116.08333,11,11 / Along the Yamuna
+2788,116.12500,11,11 / Along the Yamuna
+2789,116.16667,11,11 / Along the Yamuna
+2790,116.20833,11,11 / Along the Yamuna
+2791,116.25000,11,11 / Along the Yamuna
+2792,116.29167,11,11 / Along the Yamuna
+2793,116.33333,11,11 / Along the Yamuna
+2794,116.37500,11,11 / Along the Yamuna
+2795,116.41667,11,11 / Along the Yamuna
+2796,116.45833,11,11 / Along the Yamuna
+2797,116.50000,11,11 / Along the Yamuna
+2798,116.54167,11,11 / Along the Yamuna
+2799,116.58333,11,11 / Along the Yamuna
+2800,116.62500,11,11 / Along the Yamuna
+2801,116.66667,11,11 / Along the Yamuna
+2802,116.70833,11,11 / Along the Yamuna
+2803,116.75000,11,11 / Along the Yamuna
+2804,116.79167,11,11 / Along the Yamuna
+2805,116.83333,11,11 / Along the Yamuna
+2806,116.87500,11,11 / Along the Yamuna
+2807,116.91667,11,11 / Along the Yamuna
+2808,116.95833,11,11 / Along the Yamuna
+2809,117.00000,11,11 / Along the Yamuna
+2810,117.04167,11,11 / Along the Yamuna
+2811,117.08333,11,11 / Along the Yamuna
+2812,117.12500,11,11 / Along the Yamuna
+2813,117.16667,11,11 / Along the Yamuna
+2814,117.20833,11,11 / Along the Yamuna
+2815,117.25000,11,11 / Along the Yamuna
+2816,117.29167,11,11 / Along the Yamuna
+2817,117.33333,11,11 / Along the Yamuna
+2818,117.37500,11,11 / Along the Yamuna
+2819,117.41667,11,11 / Along the Yamuna
+2820,117.45833,11,11 / Along the Yamuna
+2821,117.50000,11,11 / Along the Yamuna
+2822,117.54167,11,11 / Along the Yamuna
+2823,117.58333,11,11 / Along the Yamuna
+2824,117.62500,11,11 / Along the Yamuna
+2825,117.66667,11,11 / Along the Yamuna
+2826,117.70833,11,11 / Along the Yamuna
+2827,117.75000,11,11 / Along the Yamuna
+2828,117.79167,11,11 / Along the Yamuna
+2829,117.83333,11,11 / Along the Yamuna
+2830,117.87500,11,11 / Along the Yamuna
+2831,117.91667,11,11 / Along the Yamuna
+2832,117.95833,11,11 / Along the Yamuna
+2833,118.00000,11,11 / Along the Yamuna
+2834,118.04167,11,11 / Along the Yamuna
+2835,118.08333,11,11 / Along the Yamuna
+2836,118.12500,11,11 / Along the Yamuna
+2837,118.16667,11,11 / Along the Yamuna
+2838,118.20833,11,11 / Along the Yamuna
+2839,118.25000,11,11 / Along the Yamuna
+2840,118.29167,11,11 / Along the Yamuna
+2841,118.33333,11,11 / Along the Yamuna
+2842,118.37500,11,11 / Along the Yamuna
+2843,118.41667,11,11 / Along the Yamuna
+2844,118.45833,11,11 / Along the Yamuna
+2845,118.50000,11,11 / Along the Yamuna
+2846,118.54167,11,11 / Along the Yamuna
+2847,118.58333,11,11 / Along the Yamuna
+2848,118.62500,11,11 / Along the Yamuna
+2849,118.66667,11,11 / Along the Yamuna
+2850,118.70833,11,11 / Along the Yamuna
+2851,118.75000,11,11 / Along the Yamuna
+2852,118.79167,11,11 / Along the Yamuna
+2853,118.83333,11,11 / Along the Yamuna
+2854,118.87500,11,11 / Along the Yamuna
+2855,118.91667,11,11 / Along the Yamuna
+2856,118.95833,11,11 / Along the Yamuna
+2857,119.00000,11,11 / Along the Yamuna
+2858,119.04167,11,11 / Along the Yamuna
+2859,119.08333,11,11 / Along the Yamuna
+2860,119.12500,11,11 / Along the Yamuna
+2861,119.16667,11,11 / Along the Yamuna
+2862,119.20833,11,11 / Along the Yamuna
+2863,119.25000,11,11 / Along the Yamuna
+2864,119.29167,11,11 / Along the Yamuna
+2865,119.33333,11,11 / Along the Yamuna
+2866,119.37500,11,11 / Along the Yamuna
+2867,119.41667,11,11 / Along the Yamuna
+2868,119.45833,11,11 / Along the Yamuna
+2869,119.50000,11,11 / Along the Yamuna
+2870,119.54167,11,11 / Along the Yamuna
+2871,119.58333,11,11 / Along the Yamuna
+2872,119.62500,11,11 / Along the Yamuna
+2873,119.66667,11,11 / Along the Yamuna
+2874,119.70833,11,11 / Along the Yamuna
+2875,119.75000,11,11 / Along the Yamuna
+2876,119.79167,11,11 / Along the Yamuna
+2877,119.83333,11,11 / Along the Yamuna
+2878,119.87500,11,11 / Along the Yamuna
+2879,119.91667,11,11 / Along the Yamuna
+2880,119.95833,11,11 / Along the Yamuna
